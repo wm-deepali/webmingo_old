@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.webmingo.com/sitemap.xml
+Allow: /contact/
+Disallow: /index.php/
+Disallow: /index.php/home
+Disallow: /index.php/contact-us

@@ -1,0 +1,30 @@
+[15-Dec-2018 13:30:37 Asia/Kolkata] PHP Fatal error:  require(): Failed opening required 'instamojo/Instamojo.php' (include_path='.:/opt/alt/php71/usr/share/pear') in /home/webmingo/public_html/in/application/libraries/Instamojo.php on line 3
+[07-Jul-2019 09:35:41 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[07-Jul-2019 09:35:41 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[19-Jul-2019 09:09:32 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[19-Jul-2019 09:09:33 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[01-Sep-2019 03:03:55 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[01-Sep-2019 03:03:55 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[10-Sep-2019 06:43:16 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[10-Sep-2019 06:43:16 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[29-Sep-2019 19:36:33 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[29-Sep-2019 19:36:33 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[30-Sep-2019 07:50:02 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[30-Sep-2019 07:50:02 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[02-Oct-2019 00:42:23 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Front::exclusive_offer() in /home/webmingo/public_html/webmingo.in/application/controllers/Front.php on line 1571
+[15-Oct-2019 07:15:37 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[15-Oct-2019 07:15:37 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[02-Nov-2019 15:35:45 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[02-Nov-2019 15:35:45 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[08-Nov-2019 20:53:07 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[08-Nov-2019 20:53:07 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[12-Nov-2019 22:30:34 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[12-Nov-2019 22:30:34 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[13-Nov-2019 06:07:26 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[13-Nov-2019 06:07:26 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[25-Nov-2019 13:14:27 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[25-Nov-2019 13:14:27 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[17-Dec-2019 19:30:15 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[17-Dec-2019 19:30:15 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0
+[08-Jan-2020 14:55:32 Asia/Kolkata] PHP Warning:  session_write_close(): Cannot call session save handler in a recursive manner in Unknown on line 0
+[08-Jan-2020 14:55:32 Asia/Kolkata] PHP Warning:  session_write_close(): Failed to write session data using user defined save handler. (session.save_path: /tmp) in Unknown on line 0

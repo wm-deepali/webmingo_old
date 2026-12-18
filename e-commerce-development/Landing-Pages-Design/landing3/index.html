@@ -1,0 +1,854 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+.pg{background:#fff;color:#111;font-family:'Inter',sans-serif;}
+
+/* NAV */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;height:62px;border-bottom:1px solid #e5e7eb;background:#fff;}
+.logo{display:flex;align-items:center;gap:9px;}
+.logo-mark{width:34px;height:34px;background:#1a2e1a;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#4ade80;font-size:15px;font-weight:800;}
+.logo-text{font-size:15px;font-weight:700;color:#1a2e1a;letter-spacing:-.3px;}
+.nav-cta{background:#1a2e1a;color:#fff;padding:9px 20px;border-radius:8px;font-size:13px;font-weight:600;border:none;cursor:pointer;}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding:4.5rem 2.5rem 3.5rem;max-width:1100px;margin:0 auto;}
+.badge{display:inline-flex;align-items:center;gap:6px;background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;font-size:11px;font-weight:600;padding:5px 13px;border-radius:20px;margin-bottom:1.2rem;}
+.bdot{width:6px;height:6px;background:#22c55e;border-radius:50%;}
+.hero h1{font-size:2.5rem;font-weight:700;color:#111;line-height:1.15;letter-spacing:-1px;margin-bottom:.9rem;}
+.price-tag{color:#166534;}
+.hero-sub{font-size:.95rem;color:#6b7280;line-height:1.7;margin-bottom:2rem;}
+.btn-g{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-p{background:#1a2e1a;color:#fff;padding:12px 22px;border-radius:9px;font-size:14px;font-weight:600;border:none;cursor:pointer;}
+.btn-s{background:#fff;color:#1a2e1a;padding:12px 22px;border-radius:9px;font-size:14px;font-weight:500;border:1.5px solid #1a2e1a;cursor:pointer;}
+.trust{display:flex;align-items:center;gap:8px;margin-top:1.4rem;}
+.stars{color:#f59e0b;font-size:13px;}
+.trust-t{font-size:12px;color:#6b7280;}
+
+/* BROWSER */
+.browser{background:#1a2e1a;border-radius:14px;padding:10px;box-shadow:0 20px 60px rgba(26,46,26,.22);}
+.bbar{background:#243d24;border-radius:8px 8px 0 0;padding:8px 12px;display:flex;align-items:center;gap:6px;margin-bottom:2px;}
+.d{width:8px;height:8px;border-radius:50%;}
+.burl{flex:1;background:#1a2e1a;border-radius:4px;padding:3px 10px;font-size:10px;color:#6b7280;margin:0 8px;}
+.store{background:#fff;border-radius:0 0 8px 8px;overflow:hidden;}
+.shead{background:#1a2e1a;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;}
+.slogo{color:#fff;font-size:11px;font-weight:700;}
+.snav span{color:#9ca3af;font-size:9px;margin-left:8px;}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:10px;}
+.pc{background:#f9fafb;border-radius:6px;overflow:hidden;}
+.pimg{height:50px;display:flex;align-items:center;justify-content:center;font-size:20px;}
+.pinfo{padding:5px 7px;}
+.pn{font-size:8px;font-weight:600;color:#111;}
+.pp{font-size:8px;color:#166534;font-weight:600;}
+.padd{width:100%;background:#1a2e1a;color:#fff;border:none;font-size:7px;padding:3px;cursor:pointer;}
+.sfb{background:#f3f4f6;padding:7px 16px;display:flex;justify-content:space-between;}
+.sfb span{font-size:8px;color:#9ca3af;}
+
+/* STATS */
+.stats{background:#1a2e1a;padding:2rem 2.5rem;}
+.stats-in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);}
+.stat{text-align:center;}
+.snum{font-size:2rem;font-weight:700;color:#4ade80;}
+.slbl{font-size:12px;color:#9ca3af;margin-top:2px;}
+
+/* SECTION */
+.sec{padding:4rem 2.5rem;max-width:1100px;margin:0 auto;}
+.sec-lbl{font-size:11px;font-weight:600;color:#166534;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;}
+.sec-t{font-size:2rem;font-weight:700;color:#111;letter-spacing:-.5px;line-height:1.2;}
+.sec-s{font-size:.95rem;color:#6b7280;margin-top:8px;line-height:1.6;}
+
+/* CAROUSEL SECTION */
+.carousel-wrap{background:#f9fafb;padding:4rem 0;}
+.carousel-inner{max-width:1100px;margin:0 auto;padding:0 2.5rem;}
+.carousel-header{text-align:center;margin-bottom:2.5rem;}
+.carousel-stage{position:relative;overflow:hidden;border-radius:16px;}
+.slides{display:flex;transition:transform .45s cubic-bezier(.4,0,.2,1);}
+.slide{min-width:100%;display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:center;background:#fff;border-radius:16px;border:1px solid #e5e7eb;padding:2.5rem;}
+.slide-visual{background:#1a2e1a;border-radius:12px;overflow:hidden;box-shadow:0 12px 40px rgba(26,46,26,.2);}
+.slide-topbar{background:#111;padding:9px 14px;display:flex;align-items:center;justify-content:space-between;}
+.slide-brand{color:#4ade80;font-size:11px;font-weight:700;}
+.slide-body{display:grid;grid-template-columns:120px 1fr;}
+.slide-sb{background:#111;padding:10px 6px;display:flex;flex-direction:column;gap:1px;}
+.sbi{padding:6px 8px;border-radius:5px;font-size:9px;color:#9ca3af;display:flex;align-items:center;gap:6px;}
+.sbi.on{background:#1a2e1a;color:#4ade80;}
+.sbi-icon{font-size:11px;}
+.slide-content{background:#f9fafb;padding:12px;}
+
+/* --- DASHBOARD SLIDE --- */
+.ds-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px;}
+.ds-card{background:#fff;border-radius:7px;padding:8px;border:1px solid #e5e7eb;}
+.ds-lbl{font-size:8px;color:#6b7280;margin-bottom:3px;}
+.ds-val{font-size:14px;font-weight:700;color:#111;}
+.ds-sub{font-size:7px;color:#22c55e;}
+.ds-chart{background:#fff;border-radius:7px;padding:10px;border:1px solid #e5e7eb;margin-bottom:8px;}
+.ds-clbl{font-size:8px;color:#6b7280;margin-bottom:6px;font-weight:500;}
+.bars{display:flex;align-items:flex-end;gap:4px;height:50px;}
+.bar{flex:1;border-radius:2px 2px 0 0;background:#1a2e1a;opacity:.6;}
+.bar.hi{background:#22c55e;opacity:1;}
+.ds-recent{background:#fff;border-radius:7px;padding:8px;border:1px solid #e5e7eb;}
+.ds-rt{font-size:8px;font-weight:600;color:#111;margin-bottom:6px;}
+.orow{display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-bottom:1px solid #f3f4f6;}
+.orow:last-child{border:none;}
+.oid{font-size:7px;color:#374151;font-weight:500;}
+.ostatus{font-size:6px;padding:2px 6px;border-radius:10px;font-weight:500;}
+.s-new{background:#dbeafe;color:#1e40af;}
+.s-pack{background:#fef3c7;color:#92400e;}
+.s-del{background:#dcfce7;color:#166534;}
+.oamt{font-size:7px;font-weight:600;color:#111;}
+
+/* --- ORDER LISTING SLIDE --- */
+.tbl{width:100%;}
+.tbl th{font-size:8px;color:#6b7280;text-align:left;padding:0 6px 6px;font-weight:500;}
+.tbl td{font-size:8px;color:#374151;padding:5px 6px;border-bottom:1px solid #f3f4f6;}
+.tbl tr:last-child td{border:none;}
+.filter-row{display:flex;gap:6px;margin-bottom:8px;}
+.filter-chip{font-size:8px;padding:3px 10px;border-radius:12px;border:1px solid #e5e7eb;color:#6b7280;background:#fff;cursor:pointer;}
+.filter-chip.a{background:#1a2e1a;color:#4ade80;border-color:#1a2e1a;}
+
+/* --- CUSTOMER LISTING SLIDE --- */
+.cust-list{display:flex;flex-direction:column;gap:5px;}
+.cust-row{background:#fff;border-radius:6px;border:1px solid #e5e7eb;padding:7px 9px;display:flex;align-items:center;gap:8px;}
+.cav{width:26px;height:26px;border-radius:50%;background:#1a2e1a;display:flex;align-items:center;justify-content:center;font-size:9px;color:#4ade80;font-weight:700;flex-shrink:0;}
+.cn{font-size:9px;font-weight:600;color:#111;}
+.cm{font-size:7px;color:#9ca3af;}
+.co{font-size:8px;color:#166534;font-weight:600;margin-left:auto;}
+
+/* --- ORDER DETAIL SLIDE --- */
+.od-top{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;}
+.od-card{background:#fff;border-radius:7px;padding:8px;border:1px solid #e5e7eb;}
+.od-label{font-size:7px;color:#6b7280;margin-bottom:4px;font-weight:500;}
+.od-val{font-size:9px;color:#111;font-weight:500;}
+.od-items{background:#fff;border-radius:7px;padding:8px;border:1px solid #e5e7eb;margin-bottom:8px;}
+.od-it{font-size:8px;font-weight:600;color:#111;margin-bottom:6px;}
+.oi-row{display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-bottom:1px solid #f3f4f6;font-size:8px;}
+.oi-row:last-child{border:none;}
+.od-timeline{background:#fff;border-radius:7px;padding:8px;border:1px solid #e5e7eb;}
+.tl-item{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;}
+.tl-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;margin-top:2px;}
+.tl-active{background:#22c55e;}
+.tl-inactive{background:#e5e7eb;}
+.tl-text{font-size:8px;color:#374151;}
+.tl-time{font-size:7px;color:#9ca3af;}
+
+/* --- MESSAGING SLIDE --- */
+.msg-tabs{display:flex;gap:4px;margin-bottom:10px;}
+.mt{padding:5px 12px;border-radius:6px;font-size:8px;font-weight:500;border:1px solid #e5e7eb;background:#fff;color:#6b7280;cursor:pointer;}
+.mt.a{background:#1a2e1a;color:#4ade80;border-color:#1a2e1a;}
+.msg-card{background:#fff;border-radius:7px;border:1px solid #e5e7eb;padding:8px;margin-bottom:6px;}
+.msg-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+.msg-title{font-size:9px;font-weight:600;color:#111;}
+.toggle-w{width:26px;height:14px;background:#22c55e;border-radius:10px;position:relative;}
+.toggle-w::after{content:'';position:absolute;right:2px;top:2px;width:10px;height:10px;background:#fff;border-radius:50%;}
+.msg-body{font-size:8px;color:#6b7280;line-height:1.5;margin-bottom:6px;}
+.msg-preview{background:#f9fafb;border-radius:5px;padding:6px 8px;font-size:7px;color:#374151;font-style:italic;border-left:2px solid #22c55e;}
+
+/* --- CMS SLIDE --- */
+.cms-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;}
+.cms-card{background:#fff;border-radius:7px;border:1px solid #e5e7eb;padding:8px;}
+.cms-icon{font-size:18px;margin-bottom:4px;}
+.cms-title{font-size:9px;font-weight:600;color:#111;margin-bottom:2px;}
+.cms-desc{font-size:7px;color:#6b7280;}
+.cms-editor{background:#fff;border-radius:7px;border:1px solid #e5e7eb;padding:8px;}
+.cms-toolbar{display:flex;gap:4px;margin-bottom:6px;}
+.cms-tb-btn{width:20px;height:20px;background:#f3f4f6;border-radius:3px;font-size:9px;display:flex;align-items:center;justify-content:center;font-weight:600;color:#374151;}
+.cms-area{background:#f9fafb;border-radius:4px;padding:6px;font-size:8px;color:#374151;line-height:1.5;min-height:40px;}
+
+/* CAROUSEL CONTROLS */
+.car-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:1.5rem;}
+.car-btn{width:36px;height:36px;border-radius:50%;border:1.5px solid #1a2e1a;background:#fff;color:#1a2e1a;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s;}
+.car-btn:hover{background:#1a2e1a;color:#4ade80;}
+.car-dots{display:flex;gap:6px;}
+.cdot{width:7px;height:7px;border-radius:50%;background:#d1d5db;cursor:pointer;transition:all .2s;}
+.cdot.a{background:#1a2e1a;width:22px;border-radius:4px;}
+.slide-info{margin-top:0;}
+.slide-info h3{font-size:1.15rem;font-weight:700;color:#111;margin-bottom:8px;letter-spacing:-.3px;}
+.slide-info p{font-size:.875rem;color:#6b7280;line-height:1.7;margin-bottom:.75rem;}
+.slide-tag{display:inline-flex;align-items:center;gap:5px;background:#f0fdf4;color:#166534;font-size:11px;font-weight:600;padding:4px 12px;border-radius:20px;}
+
+/* FEATURES */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.5rem;}
+.feat-card{border:1px solid #e5e7eb;border-radius:14px;padding:1.4rem;}
+.feat-icon{width:42px;height:42px;background:#f0fdf4;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:.9rem;}
+.feat-t{font-size:14px;font-weight:600;color:#111;margin-bottom:5px;}
+.feat-d{font-size:13px;color:#6b7280;line-height:1.6;}
+
+/* PRICING */
+.price-wrap{background:#f9fafb;padding:4rem 2.5rem;}
+.price-in{max-width:1100px;margin:0 auto;}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.5rem;}
+.plan{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:1.75rem;position:relative;}
+.plan.pop{border:2px solid #1a2e1a;}
+.pop-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#1a2e1a;color:#4ade80;font-size:11px;font-weight:600;padding:4px 14px;border-radius:20px;white-space:nowrap;}
+.plan-name{font-size:12px;font-weight:600;color:#6b7280;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;}
+.plan-price{font-size:2rem;font-weight:700;color:#111;letter-spacing:-1px;}
+.plan-period{font-size:12px;color:#9ca3af;margin-bottom:1.4rem;}
+.plan-feats{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:1.4rem;}
+.plan-feats li{font-size:13px;color:#374151;display:flex;gap:8px;align-items:flex-start;}
+.plan-feats li::before{content:'✓';color:#166534;font-weight:700;font-size:12px;flex-shrink:0;margin-top:1px;}
+.pc-outline{width:100%;padding:11px;border-radius:9px;font-size:14px;font-weight:600;cursor:pointer;background:#fff;color:#1a2e1a;border:1.5px solid #1a2e1a;}
+.pc-fill{width:100%;padding:11px;border-radius:9px;font-size:14px;font-weight:600;cursor:pointer;background:#1a2e1a;color:#fff;border:none;}
+
+/* PROCESS */
+.proc-wrap{padding:4rem 2.5rem;max-width:1100px;margin:0 auto;}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem;position:relative;}
+.step{text-align:center;position:relative;}
+.step-conn{position:absolute;top:22px;left:58%;width:84%;height:1px;background:#e5e7eb;}
+.step-n{width:44px;height:44px;background:#1a2e1a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;color:#4ade80;margin:0 auto 1rem;}
+.step-t{font-size:14px;font-weight:600;color:#111;margin-bottom:5px;}
+.step-d{font-size:13px;color:#6b7280;line-height:1.5;}
+
+/* TESTIMONIALS */
+.testi-wrap{background:#f9fafb;padding:4rem 2.5rem;}
+.testi-in{max-width:1100px;margin:0 auto;}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.5rem;}
+.tc{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:1.4rem;}
+.tq{font-size:28px;color:#4ade80;line-height:1;margin-bottom:6px;}
+.tt{font-size:14px;color:#374151;line-height:1.7;margin-bottom:1.1rem;}
+.ta{display:flex;align-items:center;gap:10px;}
+.tav{width:36px;height:36px;background:#1a2e1a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#4ade80;}
+.tn{font-size:13px;font-weight:600;color:#111;}
+.tb{font-size:11px;color:#9ca3af;}
+
+/* FAQ */
+.faq-wrap{padding:4rem 2.5rem;max-width:760px;margin:0 auto;}
+.faq-list{margin-top:2rem;}
+.faq-item{border-bottom:1px solid #e5e7eb;}
+.faq-q{padding:1.1rem 0;font-size:15px;font-weight:500;color:#111;display:flex;justify-content:space-between;align-items:center;cursor:pointer;}
+.faq-q span{color:#1a2e1a;font-size:20px;transition:transform .2s;line-height:1;}
+.faq-a{font-size:14px;color:#6b7280;line-height:1.7;padding-bottom:1rem;display:none;}
+.faq-item.op .faq-a{display:block;}
+.faq-item.op .faq-q span{transform:rotate(45deg);}
+
+/* CTA BANNER */
+.cta-banner{background:#1a2e1a;padding:4rem 2.5rem;text-align:center;}
+.cta-banner h2{font-size:2rem;font-weight:700;color:#fff;margin-bottom:.6rem;letter-spacing:-.5px;}
+.cta-banner p{font-size:1rem;color:#9ca3af;margin-bottom:2rem;}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+.wa-btn{background:#25D366;color:#fff;padding:13px 26px;border-radius:9px;font-size:15px;font-weight:600;border:none;cursor:pointer;display:flex;align-items:center;gap:8px;}
+.call-btn{background:transparent;color:#fff;padding:13px 26px;border-radius:9px;font-size:15px;font-weight:500;border:1.5px solid rgba(255,255,255,.4);cursor:pointer;}
+
+/* FOOTER */
+.footer{background:#111;padding:2rem 2.5rem;}
+.footer-top{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;padding-bottom:1.5rem;border-bottom:1px solid #1f1f1f;}
+.footer-brand{color:#4ade80;font-size:15px;font-weight:700;margin-bottom:8px;}
+.footer-desc{font-size:12px;color:#6b7280;line-height:1.7;margin-bottom:12px;}
+.footer-contact{display:flex;flex-direction:column;gap:6px;}
+.fc-item{display:flex;align-items:center;gap:8px;font-size:13px;color:#d1d5db;font-weight:500;}
+.fc-icon{font-size:15px;}
+.footer-col-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:12px;}
+.footer-links{display:flex;flex-direction:column;gap:8px;}
+.footer-links a{font-size:12px;color:#6b7280;text-decoration:none;}
+.footer-links a:hover{color:#4ade80;}
+.footer-bottom{max-width:1100px;margin:1.2rem auto 0;display:flex;justify-content:space-between;align-items:center;}
+.footer-copy{font-size:12px;color:#4b5563;}
+.footer-social{display:flex;gap:10px;}
+.fsoc{width:28px;height:28px;background:#1f2937;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;cursor:pointer;}
+</style>
+
+<div class="pg">
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="logo">
+    <div class="logo-mark">W</div>
+    <span class="logo-text">WebMingo</span>
+  </div>
+  <button class="nav-cta">WhatsApp Us</button>
+</nav>
+
+<!-- HERO -->
+<section style="background:linear-gradient(180deg,#f0fdf4 0%,#fff 100%);">
+  <div class="hero">
+    <div>
+      <div class="badge"><div class="bdot"></div>Custom E-Commerce Development</div>
+      <h1>Your Own Online Store,<br>Starting at <span class="price-tag">₹24,999</span></h1>
+      <p class="hero-sub">Fully custom e-commerce website with a powerful admin panel — manage products, orders, payments, and customers from one place. Live in 7 days.</p>
+      <div class="btn-g">
+        <button class="btn-p">Get Free Consultation</button>
+        <button class="btn-s">View Portfolio</button>
+      </div>
+      <div class="trust">
+        <span class="stars">★★★★★</span>
+        <span class="trust-t">Trusted by 1500+ businesses · 10+ years · Lucknow & Noida</span>
+      </div>
+    </div>
+    <div>
+      <div class="browser">
+        <div class="bbar">
+          <div class="d" style="background:#ff5f57"></div>
+          <div class="d" style="background:#febc2e"></div>
+          <div class="d" style="background:#28c840"></div>
+          <div class="burl">yourclientstore.com</div>
+        </div>
+        <div class="store">
+          <div class="shead">
+            <span class="slogo">✦ MY STORE</span>
+            <div class="snav"><span>Home</span><span>Shop</span><span>About</span></div>
+            <span style="color:#4ade80;font-size:13px;">🛒</span>
+          </div>
+          <div class="pgrid">
+            <div class="pc"><div class="pimg">👗</div><div class="pinfo"><div class="pn">Silk Kurta</div><div class="pp">₹1,299</div></div><button class="padd">Add to Cart</button></div>
+            <div class="pc"><div class="pimg">💍</div><div class="pinfo"><div class="pn">Necklace</div><div class="pp">₹2,499</div></div><button class="padd">Add to Cart</button></div>
+            <div class="pc"><div class="pimg">👜</div><div class="pinfo"><div class="pn">Handbag</div><div class="pp">₹1,799</div></div><button class="padd">Add to Cart</button></div>
+            <div class="pc"><div class="pimg">👠</div><div class="pinfo"><div class="pn">Heels</div><div class="pp">₹899</div></div><button class="padd">Add to Cart</button></div>
+            <div class="pc"><div class="pimg">🧣</div><div class="pinfo"><div class="pn">Dupatta</div><div class="pp">₹499</div></div><button class="padd">Add to Cart</button></div>
+            <div class="pc"><div class="pimg">🧴</div><div class="pinfo"><div class="pn">Skincare</div><div class="pp">₹649</div></div><button class="padd">Add to Cart</button></div>
+          </div>
+          <div class="sfb"><span>© 2025 My Store</span><span>Powered by WebMingo</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-in">
+    <div class="stat"><div class="snum">1500+</div><div class="slbl">Satisfied Clients</div></div>
+    <div class="stat"><div class="snum">10+</div><div class="slbl">Years of Experience</div></div>
+    <div class="stat"><div class="snum">7 Days</div><div class="slbl">Delivery Guarantee</div></div>
+    <div class="stat"><div class="snum">₹24,999</div><div class="slbl">Starting Price</div></div>
+  </div>
+</div>
+
+<!-- CAROUSEL SECTION -->
+<div class="carousel-wrap">
+  <div class="carousel-inner">
+    <div class="carousel-header">
+      <div class="sec-lbl" style="text-align:center;">Powerful Admin Panel</div>
+      <div class="sec-t" style="text-align:center;">Everything You Need to Run Your Store</div>
+      <p class="sec-s" style="text-align:center;margin:8px auto 0;max-width:520px;">A complete, beautifully designed admin panel comes with every store we build — no coding needed, ever.</p>
+    </div>
+
+    <div class="carousel-stage">
+      <div class="slides" id="slides">
+
+        <!-- SLIDE 1: DASHBOARD -->
+        <div class="slide">
+          <div class="slide-visual">
+            <div class="slide-topbar">
+              <span class="slide-brand">⬡ WebMingo Admin</span>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <div style="background:#1a2e1a;border-radius:4px;padding:2px 8px;font-size:8px;color:#4ade80;">🔔 3 new orders</div>
+                <div style="width:22px;height:22px;background:#1a2e1a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;color:#4ade80;font-weight:700;">A</div>
+              </div>
+            </div>
+            <div class="slide-body">
+              <div class="slide-sb">
+                <div class="sbi on"><span class="sbi-icon">📊</span>Dashboard</div>
+                <div class="sbi"><span class="sbi-icon">📦</span>Orders</div>
+                <div class="sbi"><span class="sbi-icon">🛒</span>Products</div>
+                <div class="sbi"><span class="sbi-icon">📁</span>Categories</div>
+                <div class="sbi"><span class="sbi-icon">👥</span>Customers</div>
+                <div class="sbi"><span class="sbi-icon">🏷️</span>Coupons</div>
+                <div class="sbi"><span class="sbi-icon">🚚</span>Delivery</div>
+                <div class="sbi"><span class="sbi-icon">💳</span>Payments</div>
+                <div class="sbi"><span class="sbi-icon">💬</span>Messaging</div>
+                <div class="sbi"><span class="sbi-icon">📝</span>CMS Pages</div>
+                <div class="sbi"><span class="sbi-icon">📈</span>Reports</div>
+                <div class="sbi"><span class="sbi-icon">⚙️</span>Settings</div>
+              </div>
+              <div class="slide-content">
+                <div class="ds-stats">
+                  <div class="ds-card"><div class="ds-lbl">Today's Sales</div><div class="ds-val">₹12,450</div><div class="ds-sub">↑ 18%</div></div>
+                  <div class="ds-card"><div class="ds-lbl">Orders</div><div class="ds-val">34</div><div class="ds-sub">↑ 6 new</div></div>
+                  <div class="ds-card"><div class="ds-lbl">Products</div><div class="ds-val">128</div><div class="ds-sub">3 low stock</div></div>
+                  <div class="ds-card"><div class="ds-lbl">Customers</div><div class="ds-val">892</div><div class="ds-sub">↑ 12 new</div></div>
+                </div>
+                <div class="ds-chart">
+                  <div class="ds-clbl">Revenue — Last 7 Days</div>
+                  <div class="bars">
+                    <div class="bar" style="height:38%"></div>
+                    <div class="bar" style="height:54%"></div>
+                    <div class="bar" style="height:33%"></div>
+                    <div class="bar" style="height:70%"></div>
+                    <div class="bar" style="height:50%"></div>
+                    <div class="bar" style="height:82%"></div>
+                    <div class="bar hi" style="height:100%"></div>
+                  </div>
+                </div>
+                <div class="ds-recent">
+                  <div class="ds-rt">Recent Orders</div>
+                  <div class="orow"><span class="oid">#1082</span><span class="ostatus s-new">New</span><span class="oamt">₹2,399</span></div>
+                  <div class="orow"><span class="oid">#1081</span><span class="ostatus s-pack">Packed</span><span class="oamt">₹899</span></div>
+                  <div class="orow"><span class="oid">#1080</span><span class="ostatus s-del">Delivered</span><span class="oamt">₹1,750</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-info">
+            <div class="slide-tag">📊 Dashboard</div>
+            <h3 style="margin-top:12px;">Your Business at a Glance</h3>
+            <p>The dashboard gives you a real-time overview of your entire store — today's revenue, pending orders, top-selling products, and new customer sign-ups, all in one place.</p>
+            <p>Visual revenue charts help you spot trends instantly and make smarter decisions for your business.</p>
+          </div>
+        </div>
+
+        <!-- SLIDE 2: ORDER LISTING -->
+        <div class="slide">
+          <div class="slide-visual">
+            <div class="slide-topbar">
+              <span class="slide-brand">⬡ WebMingo Admin</span>
+              <div style="background:#1a2e1a;border-radius:4px;padding:2px 8px;font-size:8px;color:#4ade80;">+ New Order</div>
+            </div>
+            <div class="slide-body">
+              <div class="slide-sb">
+                <div class="sbi"><span class="sbi-icon">📊</span>Dashboard</div>
+                <div class="sbi on"><span class="sbi-icon">📦</span>Orders</div>
+                <div class="sbi"><span class="sbi-icon">🛒</span>Products</div>
+                <div class="sbi"><span class="sbi-icon">📁</span>Categories</div>
+                <div class="sbi"><span class="sbi-icon">👥</span>Customers</div>
+                <div class="sbi"><span class="sbi-icon">🏷️</span>Coupons</div>
+                <div class="sbi"><span class="sbi-icon">🚚</span>Delivery</div>
+                <div class="sbi"><span class="sbi-icon">💳</span>Payments</div>
+                <div class="sbi"><span class="sbi-icon">💬</span>Messaging</div>
+                <div class="sbi"><span class="sbi-icon">📝</span>CMS Pages</div>
+                <div class="sbi"><span class="sbi-icon">📈</span>Reports</div>
+                <div class="sbi"><span class="sbi-icon">⚙️</span>Settings</div>
+              </div>
+              <div class="slide-content">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                  <div style="font-size:10px;font-weight:600;color:#111;">All Orders (34)</div>
+                  <div style="font-size:8px;background:#1a2e1a;color:#4ade80;padding:3px 9px;border-radius:5px;">Export CSV</div>
+                </div>
+                <div class="filter-row">
+                  <span class="filter-chip a">All</span>
+                  <span class="filter-chip">New</span>
+                  <span class="filter-chip">Packed</span>
+                  <span class="filter-chip">Shipped</span>
+                  <span class="filter-chip">Delivered</span>
+                </div>
+                <table class="tbl">
+                  <tr><th>Order</th><th>Customer</th><th>Items</th><th>Status</th><th>Amount</th></tr>
+                  <tr><td>#1082</td><td>Priya S.</td><td>2</td><td><span class="ostatus s-new">New</span></td><td>₹2,399</td></tr>
+                  <tr><td>#1081</td><td>Rahul K.</td><td>1</td><td><span class="ostatus s-pack">Packed</span></td><td>₹899</td></tr>
+                  <tr><td>#1080</td><td>Meena T.</td><td>3</td><td><span class="ostatus s-del">Delivered</span></td><td>₹1,750</td></tr>
+                  <tr><td>#1079</td><td>Amit V.</td><td>1</td><td><span class="ostatus s-new">New</span></td><td>₹3,200</td></tr>
+                  <tr><td>#1078</td><td>Sunita R.</td><td>2</td><td><span class="ostatus s-pack">Packed</span></td><td>₹1,100</td></tr>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="slide-info">
+            <div class="slide-tag">📦 Order Management</div>
+            <h3 style="margin-top:12px;">Track Every Order, End to End</h3>
+            <p>View all incoming orders in one clean list — filter by status (New, Packed, Shipped, Delivered), search by customer name, and export reports anytime.</p>
+            <p>One-click status updates and automatic WhatsApp notifications keep your customers informed at every step.</p>
+          </div>
+        </div>
+
+        <!-- SLIDE 3: CUSTOMER LISTING -->
+        <div class="slide">
+          <div class="slide-visual">
+            <div class="slide-topbar">
+              <span class="slide-brand">⬡ WebMingo Admin</span>
+              <div style="background:#1a2e1a;border-radius:4px;padding:2px 8px;font-size:8px;color:#4ade80;">Export List</div>
+            </div>
+            <div class="slide-body">
+              <div class="slide-sb">
+                <div class="sbi"><span class="sbi-icon">📊</span>Dashboard</div>
+                <div class="sbi"><span class="sbi-icon">📦</span>Orders</div>
+                <div class="sbi"><span class="sbi-icon">🛒</span>Products</div>
+                <div class="sbi"><span class="sbi-icon">📁</span>Categories</div>
+                <div class="sbi on"><span class="sbi-icon">👥</span>Customers</div>
+                <div class="sbi"><span class="sbi-icon">🏷️</span>Coupons</div>
+                <div class="sbi"><span class="sbi-icon">🚚</span>Delivery</div>
+                <div class="sbi"><span class="sbi-icon">💳</span>Payments</div>
+                <div class="sbi"><span class="sbi-icon">💬</span>Messaging</div>
+                <div class="sbi"><span class="sbi-icon">📝</span>CMS Pages</div>
+                <div class="sbi"><span class="sbi-icon">📈</span>Reports</div>
+                <div class="sbi"><span class="sbi-icon">⚙️</span>Settings</div>
+              </div>
+              <div class="slide-content">
+                <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+                  <div style="font-size:10px;font-weight:600;color:#111;">Customers (892)</div>
+                  <div style="font-size:8px;background:#f3f4f6;color:#374151;padding:3px 9px;border-radius:5px;">🔍 Search</div>
+                </div>
+                <div class="cust-list">
+                  <div class="cust-row"><div class="cav">PS</div><div><div class="cn">Priya Sharma</div><div class="cm">priya@gmail.com · Delhi</div></div><span class="co">8 orders</span></div>
+                  <div class="cust-row"><div class="cav">RK</div><div><div class="cn">Rahul Kumar</div><div class="cm">rahul@gmail.com · Mumbai</div></div><span class="co">5 orders</span></div>
+                  <div class="cust-row"><div class="cav">MT</div><div><div class="cn">Meena Tiwari</div><div class="cm">meena@gmail.com · Lucknow</div></div><span class="co">12 orders</span></div>
+                  <div class="cust-row"><div class="cav">AV</div><div><div class="cn">Amit Verma</div><div class="cm">amit@gmail.com · Kanpur</div></div><span class="co">3 orders</span></div>
+                  <div class="cust-row"><div class="cav">SR</div><div><div class="cn">Sunita Rao</div><div class="cm">sunita@gmail.com · Jaipur</div></div><span class="co">7 orders</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-info">
+            <div class="slide-tag">👥 Customer Database</div>
+            <h3 style="margin-top:12px;">Know Your Customers Better</h3>
+            <p>A complete database of every customer who has shopped on your store — their contact info, city, total orders, and purchase history, all searchable and filterable.</p>
+            <p>Export the full list anytime for WhatsApp or email marketing campaigns to bring customers back.</p>
+          </div>
+        </div>
+
+        <!-- SLIDE 4: ORDER DETAIL -->
+        <div class="slide">
+          <div class="slide-visual">
+            <div class="slide-topbar">
+              <span class="slide-brand">⬡ Order #1082 — Detail</span>
+              <div style="background:#22c55e;border-radius:4px;padding:2px 8px;font-size:8px;color:#fff;">Mark Delivered</div>
+            </div>
+            <div class="slide-body">
+              <div class="slide-sb">
+                <div class="sbi"><span class="sbi-icon">📊</span>Dashboard</div>
+                <div class="sbi on"><span class="sbi-icon">📦</span>Orders</div>
+                <div class="sbi"><span class="sbi-icon">🛒</span>Products</div>
+                <div class="sbi"><span class="sbi-icon">📁</span>Categories</div>
+                <div class="sbi"><span class="sbi-icon">👥</span>Customers</div>
+                <div class="sbi"><span class="sbi-icon">🏷️</span>Coupons</div>
+                <div class="sbi"><span class="sbi-icon">🚚</span>Delivery</div>
+                <div class="sbi"><span class="sbi-icon">💳</span>Payments</div>
+                <div class="sbi"><span class="sbi-icon">💬</span>Messaging</div>
+                <div class="sbi"><span class="sbi-icon">📝</span>CMS Pages</div>
+                <div class="sbi"><span class="sbi-icon">📈</span>Reports</div>
+                <div class="sbi"><span class="sbi-icon">⚙️</span>Settings</div>
+              </div>
+              <div class="slide-content">
+                <div class="od-top">
+                  <div class="od-card"><div class="od-label">Customer</div><div class="od-val">Priya Sharma</div><div style="font-size:7px;color:#9ca3af;">+91 98765 43210</div></div>
+                  <div class="od-card"><div class="od-label">Payment</div><div class="od-val" style="color:#22c55e;">Paid · Razorpay</div><div style="font-size:7px;color:#9ca3af;">₹2,399 total</div></div>
+                </div>
+                <div class="od-card" style="margin-bottom:6px;"><div class="od-label">Delivery Address</div><div class="od-val">A-12, Sector 18, Noida, UP — 201301</div></div>
+                <div class="od-items">
+                  <div class="od-it">Items Ordered</div>
+                  <div class="oi-row"><span>Silk Kurta Set (Blue, M)</span><span style="font-weight:600;">₹1,299</span></div>
+                  <div class="oi-row"><span>Gold Necklace</span><span style="font-weight:600;">₹1,100</span></div>
+                </div>
+                <div class="od-timeline">
+                  <div style="font-size:8px;font-weight:600;color:#111;margin-bottom:6px;">Order Timeline</div>
+                  <div class="tl-item"><div class="tl-dot tl-active"></div><div><div class="tl-text">Order Placed</div><div class="tl-time">28 Jun, 10:30 AM</div></div></div>
+                  <div class="tl-item"><div class="tl-dot tl-active"></div><div><div class="tl-text">Payment Confirmed</div><div class="tl-time">28 Jun, 10:32 AM</div></div></div>
+                  <div class="tl-item"><div class="tl-dot tl-inactive"></div><div><div class="tl-text" style="color:#9ca3af;">Packed &amp; Shipped</div><div class="tl-time" style="color:#d1d5db;">Pending</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-info">
+            <div class="slide-tag">🔍 Order Detail</div>
+            <h3 style="margin-top:12px;">Complete Order Visibility</h3>
+            <p>Click any order to see the full picture — customer details, delivery address, items ordered, payment status, and a live timeline from placement to delivery.</p>
+            <p>Update the order status with one click and the customer gets an automatic notification via WhatsApp or SMS.</p>
+          </div>
+        </div>
+
+        <!-- SLIDE 5: MESSAGING SETTINGS -->
+        <div class="slide">
+          <div class="slide-visual">
+            <div class="slide-topbar">
+              <span class="slide-brand">⬡ Messaging Settings</span>
+            </div>
+            <div class="slide-body">
+              <div class="slide-sb">
+                <div class="sbi"><span class="sbi-icon">📊</span>Dashboard</div>
+                <div class="sbi"><span class="sbi-icon">📦</span>Orders</div>
+                <div class="sbi"><span class="sbi-icon">🛒</span>Products</div>
+                <div class="sbi"><span class="sbi-icon">📁</span>Categories</div>
+                <div class="sbi"><span class="sbi-icon">👥</span>Customers</div>
+                <div class="sbi"><span class="sbi-icon">🏷️</span>Coupons</div>
+                <div class="sbi"><span class="sbi-icon">🚚</span>Delivery</div>
+                <div class="sbi"><span class="sbi-icon">💳</span>Payments</div>
+                <div class="sbi on"><span class="sbi-icon">💬</span>Messaging</div>
+                <div class="sbi"><span class="sbi-icon">📝</span>CMS Pages</div>
+                <div class="sbi"><span class="sbi-icon">📈</span>Reports</div>
+                <div class="sbi"><span class="sbi-icon">⚙️</span>Settings</div>
+              </div>
+              <div class="slide-content">
+                <div class="msg-tabs">
+                  <span class="mt a">WhatsApp</span>
+                  <span class="mt">SMS</span>
+                  <span class="mt">Email</span>
+                </div>
+                <div class="msg-card">
+                  <div class="msg-header"><span class="msg-title">Order Placed Alert</span><div class="toggle-w"></div></div>
+                  <div class="msg-body">Sent to customer when order is placed successfully.</div>
+                  <div class="msg-preview">Hi {name}, your order #{order_id} has been placed! Total: ₹{amount}. We'll notify you when it ships. — {store_name}</div>
+                </div>
+                <div class="msg-card">
+                  <div class="msg-header"><span class="msg-title">Order Shipped Alert</span><div class="toggle-w"></div></div>
+                  <div class="msg-body">Sent when order is marked as shipped.</div>
+                  <div class="msg-preview">Hi {name}, your order #{order_id} is on the way! Expected delivery in 2-3 days. — {store_name}</div>
+                </div>
+                <div class="msg-card">
+                  <div class="msg-header"><span class="msg-title">Delivery Confirmation</span><div class="toggle-w"></div></div>
+                  <div class="msg-body">Sent when order is marked as delivered.</div>
+                  <div class="msg-preview">Hi {name}, order delivered! We'd love your review. Thank you — {store_name}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-info">
+            <div class="slide-tag">💬 Messaging</div>
+            <h3 style="margin-top:12px;">WhatsApp, SMS & Email — All in One</h3>
+            <p>Set up automated notifications for your customers across WhatsApp, SMS, and Email. Configure message templates for every stage — order placed, shipped, and delivered.</p>
+            <p>Toggle each notification on or off anytime from a single screen. No third-party tools needed.</p>
+          </div>
+        </div>
+
+        <!-- SLIDE 6: CMS PAGES -->
+        <div class="slide">
+          <div class="slide-visual">
+            <div class="slide-topbar">
+              <span class="slide-brand">⬡ Content Management</span>
+              <div style="background:#1a2e1a;border-radius:4px;padding:2px 8px;font-size:8px;color:#4ade80;">+ New Page</div>
+            </div>
+            <div class="slide-body">
+              <div class="slide-sb">
+                <div class="sbi"><span class="sbi-icon">📊</span>Dashboard</div>
+                <div class="sbi"><span class="sbi-icon">📦</span>Orders</div>
+                <div class="sbi"><span class="sbi-icon">🛒</span>Products</div>
+                <div class="sbi"><span class="sbi-icon">📁</span>Categories</div>
+                <div class="sbi"><span class="sbi-icon">👥</span>Customers</div>
+                <div class="sbi"><span class="sbi-icon">🏷️</span>Coupons</div>
+                <div class="sbi"><span class="sbi-icon">🚚</span>Delivery</div>
+                <div class="sbi"><span class="sbi-icon">💳</span>Payments</div>
+                <div class="sbi"><span class="sbi-icon">💬</span>Messaging</div>
+                <div class="sbi on"><span class="sbi-icon">📝</span>CMS Pages</div>
+                <div class="sbi"><span class="sbi-icon">📈</span>Reports</div>
+                <div class="sbi"><span class="sbi-icon">⚙️</span>Settings</div>
+              </div>
+              <div class="slide-content">
+                <div class="cms-grid">
+                  <div class="cms-card"><div class="cms-icon">🏠</div><div class="cms-title">Homepage Banner</div><div class="cms-desc">Edit hero text & images</div></div>
+                  <div class="cms-card"><div class="cms-icon">ℹ️</div><div class="cms-title">About Us</div><div class="cms-desc">Story, team, mission</div></div>
+                  <div class="cms-card" style="border-color:#1a2e1a;"><div class="cms-icon">📋</div><div class="cms-title">Terms & Policy</div><div class="cms-desc">Legal pages — editing</div></div>
+                  <div class="cms-card"><div class="cms-icon">📞</div><div class="cms-title">Contact Page</div><div class="cms-desc">Address, map, form</div></div>
+                </div>
+                <div class="cms-editor">
+                  <div style="font-size:8px;font-weight:600;color:#111;margin-bottom:6px;">Editing: About Us</div>
+                  <div class="cms-toolbar">
+                    <div class="cms-tb-btn">B</div>
+                    <div class="cms-tb-btn" style="font-style:italic;">I</div>
+                    <div class="cms-tb-btn" style="text-decoration:underline;">U</div>
+                    <div class="cms-tb-btn">H1</div>
+                    <div class="cms-tb-btn">🔗</div>
+                    <div class="cms-tb-btn">📷</div>
+                  </div>
+                  <div class="cms-area">WebMingo has been building websites for small businesses since 2013. Our team of expert developers and designers...</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-info">
+            <div class="slide-tag">📝 Content Management</div>
+            <h3 style="margin-top:12px;">Update Your Website Content Yourself</h3>
+            <p>Edit your homepage banners, About Us, Terms & Conditions, Contact page and more — directly from the admin panel using a simple rich-text editor.</p>
+            <p>No developer needed for content updates. Change text, images, and page info anytime you want.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="car-nav">
+      <button class="car-btn" onclick="moveCar(-1)">&#8592;</button>
+      <div class="car-dots" id="carDots"></div>
+      <button class="car-btn" onclick="moveCar(1)">&#8594;</button>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div class="sec" style="padding-top:4rem;padding-bottom:4rem;max-width:100%;background:#fff;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 2.5rem;">
+  <div class="sec-lbl">What's Included</div>
+  <div class="sec-t">Everything in One Package — No Hidden Costs</div>
+  <div class="feat-grid">
+    <div class="feat-card"><div class="feat-icon">📱</div><div class="feat-t">Mobile-First Design</div><div class="feat-d">80% of Indian customers shop from their phones. Your store looks and works perfectly on every device.</div></div>
+    <div class="feat-card"><div class="feat-icon">💳</div><div class="feat-t">Payment Gateway</div><div class="feat-d">Razorpay, PhonePe, UPI, Net Banking, and Cash on Delivery — integrated at zero setup fee.</div></div>
+    <div class="feat-card"><div class="feat-icon">📦</div><div class="feat-t">Order Management</div><div class="feat-d">Track every order from placement to delivery. Automatic WhatsApp and SMS alerts for customers.</div></div>
+    <div class="feat-card"><div class="feat-icon">🔍</div><div class="feat-t">SEO Ready</div><div class="feat-d">Built with SEO best practices — fast loading, meta tags, sitemap — so Google finds you first.</div></div>
+    <div class="feat-card"><div class="feat-icon">🏪</div><div class="feat-t">Unlimited Products</div><div class="feat-d">Add as many products as you need. Categories, variants (size, color), images — all manageable by you.</div></div>
+    <div class="feat-card"><div class="feat-icon">🎓</div><div class="feat-t">Training + 30-Day Support</div><div class="feat-d">We train you to manage your store confidently. Free support for 30 days after launch, included.</div></div>
+  </div>
+  </div>
+</div>
+
+<!-- PRICING -->
+<div class="price-wrap">
+  <div class="price-in">
+    <div style="text-align:center;">
+      <div class="sec-lbl" style="text-align:center;">Transparent Pricing</div>
+      <div class="sec-t" style="text-align:center;">No Hidden Charges, Ever</div>
+      <p class="sec-s" style="text-align:center;margin:8px auto 0;">One-time payment. No monthly subscription. No surprise fees.</p>
+    </div>
+    <div class="price-grid">
+      <div class="plan">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price"><sup style="font-size:1rem;font-weight:500;">₹</sup>24,999</div>
+        <div class="plan-period">one-time · perfect for new stores</div>
+        <ul class="plan-feats">
+          <li>Custom design (your brand)</li>
+          <li>Up to 100 products</li>
+          <li>Payment gateway setup</li>
+          <li>Mobile responsive</li>
+          <li>WhatsApp order alerts</li>
+          <li>Basic SEO setup</li>
+          <li>30-day free support</li>
+        </ul>
+        <button class="pc-outline">Get Started</button>
+      </div>
+      <div class="plan pop">
+        <div class="pop-badge">⭐ Most Popular</div>
+        <div class="plan-name">Growth</div>
+        <div class="plan-price"><sup style="font-size:1rem;font-weight:500;">₹</sup>39,999</div>
+        <div class="plan-period">one-time · for growing businesses</div>
+        <ul class="plan-feats">
+          <li>Everything in Starter</li>
+          <li>Unlimited products</li>
+          <li>Coupon & discount system</li>
+          <li>Customer accounts & wishlist</li>
+          <li>SMS & Email notifications</li>
+          <li>Delivery zone management</li>
+          <li>60-day free support</li>
+        </ul>
+        <button class="pc-fill">Get Started</button>
+      </div>
+      <div class="plan">
+        <div class="plan-name">Premium</div>
+        <div class="plan-price"><sup style="font-size:1rem;font-weight:500;">₹</sup>59,999</div>
+        <div class="plan-period">one-time · full-scale store</div>
+        <ul class="plan-feats">
+          <li>Everything in Growth</li>
+          <li>Multi-vendor support</li>
+          <li>Advanced analytics & reports</li>
+          <li>ERP / CRM integration</li>
+          <li>Priority support</li>
+          <li>90-day free support</li>
+        </ul>
+        <button class="pc-outline">Get Started</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<div class="proc-wrap">
+  <div style="text-align:center;">
+    <div class="sec-lbl" style="text-align:center;">How It Works</div>
+    <div class="sec-t" style="text-align:center;">From Call to Live Store in 7 Days</div>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="step-conn"></div><div class="step-n">1</div><div class="step-t">Free Consultation</div><div class="step-d">15-minute call to understand your business and requirements — no pressure</div></div>
+    <div class="step"><div class="step-conn"></div><div class="step-n">2</div><div class="step-t">Design Approval</div><div class="step-d">We share a custom design mockup with your brand colors and logo for your approval</div></div>
+    <div class="step"><div class="step-conn"></div><div class="step-n">3</div><div class="step-t">Development</div><div class="step-d">Full store built — front-end, admin panel, payment gateway, everything integrated</div></div>
+    <div class="step"><div class="step-n">4</div><div class="step-t">Launch & Training</div><div class="step-d">Your store goes live. We train you on the admin panel and support you for 30 days</div></div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div class="testi-wrap">
+  <div class="testi-in">
+    <div style="text-align:center;">
+      <div class="sec-lbl" style="text-align:center;">Client Stories</div>
+      <div class="sec-t" style="text-align:center;">What Our Clients Say</div>
+    </div>
+    <div class="testi-grid">
+      <div class="tc"><div class="tq">"</div><p class="tt">WebMingo built our store in 7 days. We moved from WhatsApp orders to a proper website — sales have tripled since launch!</p><div class="ta"><div class="tav">RK</div><div><div class="tn">Rajesh Kumar</div><div class="tb">Delhi Dabba, New Delhi</div></div></div></div>
+      <div class="tc"><div class="tq">"</div><p class="tt">I thought a website would be too expensive and complicated. WebMingo made it simple and affordable — the admin panel is very easy to use.</p><div class="ta"><div class="tav">SM</div><div><div class="tn">Sunita Mishra</div><div class="tb">Nafees Nursery, Lucknow</div></div></div></div>
+      <div class="tc"><div class="tq">"</div><p class="tt">Their team is extremely responsive. Raised an issue on WhatsApp at night, it was resolved by morning. Highly recommended!</p><div class="ta"><div class="tav">AV</div><div><div class="tn">Amit Verma</div><div class="tb">PPearl Consultancy</div></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="faq-wrap">
+  <div style="text-align:center;">
+    <div class="sec-lbl" style="text-align:center;">FAQs</div>
+    <div class="sec-t" style="text-align:center;">Your Questions, Answered</div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item op"><div class="faq-q" onclick="this.parentElement.classList.toggle('op')">Can I manage products myself after launch? <span>+</span></div><div class="faq-a">Yes, absolutely. We give you full training on the admin panel. You can add, edit, or remove products, update prices, and manage inventory — all without any technical knowledge.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('op')">Is hosting included in the price? <span>+</span></div><div class="faq-a">Hosting and domain setup are included for the first year. We will clearly inform you about renewal costs before they are due — no surprises.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('op')">Which payment gateways are supported? <span>+</span></div><div class="faq-a">We integrate Razorpay, PhonePe, UPI, Credit/Debit Cards, Net Banking, and Cash on Delivery — all at zero setup fee.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('op')">How long does it take to build the store? <span>+</span></div><div class="faq-a">Typically 5 to 7 working days. If you provide your content (logo, product images, details) on time, we guarantee delivery within 7 days.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('op')">What support do I get after launch? <span>+</span></div><div class="faq-a">30 days of free support is included with all plans. You can reach us via WhatsApp anytime. Extended maintenance plans are also available at affordable rates.</div></div>
+  </div>
+</div>
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <h2>Start Your Online Store Today</h2>
+  <p>Book a free 15-minute consultation — we'll show you exactly how we can grow your business online</p>
+  <div class="cta-btns">
+    <button class="wa-btn">💬 Chat on WhatsApp</button>
+    <button class="call-btn">📞 Call: +91-7607770184</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">⬡ WebMingo</div>
+      <p class="footer-desc">Web Mingo IT Solutions Pvt. Ltd. — Building powerful websites and e-commerce stores for small businesses across India since 2013.</p>
+      <div class="footer-contact">
+        <div class="fc-item"><span class="fc-icon">💬</span><span>+91-7607770184 (WhatsApp & Call)</span></div>
+        <div class="fc-item"><span class="fc-icon">✉️</span><span>business@webmingo.com</span></div>
+        <div class="fc-item"><span class="fc-icon">📍</span><span>Plot A-40, iThum IT Park, Sector 62, Noida</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <div class="footer-links">
+        <a href="#">E-Commerce Development</a>
+        <a href="#">Web Designing</a>
+        <a href="#">Digital Marketing</a>
+        <a href="#">Mobile App Development</a>
+        <a href="#">SEO Services</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Our Work</a>
+        <a href="#">Career</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Legal</div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Web Mingo IT Solutions Pvt. Ltd. All Rights Reserved.</span>
+    <div class="footer-social">
+      <div class="fsoc">f</div>
+      <div class="fsoc">in</div>
+      <div class="fsoc">tw</div>
+      <div class="fsoc">ig</div>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script>
+let cur = 0;
+const total = 6;
+const slidesEl = document.getElementById('slides');
+const dotsEl = document.getElementById('carDots');
+
+for(let i=0;i<total;i++){
+  const d = document.createElement('div');
+  d.className='cdot'+(i===0?' a':'');
+  d.onclick=()=>goTo(i);
+  dotsEl.appendChild(d);
+}
+
+function goTo(n){
+  cur=Math.max(0,Math.min(total-1,n));
+  slidesEl.style.transform=`translateX(-${cur*100}%)`;
+  document.querySelectorAll('.cdot').forEach((d,i)=>{
+    d.className='cdot'+(i===cur?' a':'');
+  });
+}
+
+function moveCar(dir){ goTo(cur+dir); }
+</script>

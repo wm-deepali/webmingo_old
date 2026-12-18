@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Mingo — Custom E-Commerce Website Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TOKENS
+============================================================ */
+:root {
+  --green-900: #0D2B1A;
+  --green-800: #14401F;
+  --green-700: #1B5C2A;
+  --green-500: #2E8B46;
+  --green-400: #3FAD5A;
+  --green-100: #E8F5EC;
+  --green-50:  #F3FAF5;
+  --gold:      #C9A43E;
+  --gold-light:#F0DFA0;
+  --white:     #FFFFFF;
+  --gray-50:   #F8F9FA;
+  --gray-100:  #F1F3F5;
+  --gray-200:  #E9ECEF;
+  --gray-400:  #9CA3AF;
+  --gray-600:  #4B5563;
+  --gray-800:  #1F2937;
+  --gray-900:  #111827;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 32px;
+  --shadow-sm: 0 1px 4px rgba(0,0,0,.06);
+  --shadow-md: 0 4px 20px rgba(0,0,0,.09);
+  --shadow-lg: 0 12px 48px rgba(0,0,0,.12);
+}
+
+/* ============================================================
+   RESET & BASE
+============================================================ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  color:var(--gray-800);
+  background:var(--white);
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+
+/* ============================================================
+   TYPOGRAPHY
+============================================================ */
+.display{font-family:'Sora',sans-serif;font-weight:800;line-height:1.1;letter-spacing:-0.03em}
+.heading{font-family:'Sora',sans-serif;font-weight:700;line-height:1.2;letter-spacing:-0.02em}
+h1.display{font-size:clamp(2.4rem,5vw,3.8rem)}
+h2.heading{font-size:clamp(1.7rem,3vw,2.4rem)}
+h3{font-size:1.15rem;font-weight:600}
+.eyebrow{
+  font-size:.78rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--green-500);
+  display:inline-flex;align-items:center;gap:6px
+}
+.eyebrow::before{content:'';width:24px;height:2px;background:var(--green-500);border-radius:2px}
+
+/* ============================================================
+   LAYOUT
+============================================================ */
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+.section{padding:96px 0}
+.section--alt{background:var(--gray-50)}
+.section--dark{background:var(--green-900);color:var(--white)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+
+/* ============================================================
+   BUTTONS
+============================================================ */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 28px;border-radius:var(--radius-md);
+  font-size:.95rem;font-weight:600;cursor:pointer;
+  border:none;transition:all .2s ease;white-space:nowrap
+}
+.btn-primary{background:var(--green-500);color:var(--white)}
+.btn-primary:hover{background:var(--green-700);transform:translateY(-1px);box-shadow:0 8px 24px rgba(46,139,70,.3)}
+.btn-outline{background:transparent;color:var(--green-500);border:2px solid var(--green-500)}
+.btn-outline:hover{background:var(--green-50)}
+.btn-white{background:var(--white);color:var(--green-700)}
+.btn-white:hover{background:var(--green-100)}
+.btn-gold{background:var(--gold);color:var(--white)}
+.btn-gold:hover{background:#b08d30}
+.btn-lg{padding:17px 36px;font-size:1rem}
+.btn-wa{background:#25D366;color:#fff}
+.btn-wa:hover{background:#1ebc5b}
+
+/* ============================================================
+   NAV
+============================================================ */
+.nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--gray-200);
+  padding:0 24px;
+}
+.nav__inner{
+  max-width:1140px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  height:68px;
+}
+.nav__logo{
+  font-family:'Sora',sans-serif;font-size:1.4rem;font-weight:800;
+  color:var(--green-900);
+}
+.nav__logo span{color:var(--green-500)}
+.nav__links{display:flex;gap:32px;list-style:none}
+.nav__links a{font-size:.88rem;font-weight:500;color:var(--gray-600);transition:color .2s}
+.nav__links a:hover{color:var(--green-600)}
+.nav__cta{display:flex;gap:12px}
+
+/* ============================================================
+   HERO
+============================================================ */
+.hero{
+  background:linear-gradient(135deg,var(--green-900) 0%,var(--green-700) 100%);
+  color:var(--white);
+  padding:100px 0 80px;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 70% 50%,rgba(201,164,62,.12) 0%,transparent 60%);
+  pointer-events:none;
+}
+.hero__grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:64px;align-items:center;position:relative;z-index:1;
+}
+.hero__eyebrow{color:var(--gold-light);margin-bottom:20px}
+.hero__eyebrow::before{background:var(--gold)}
+.hero__title{color:var(--white);margin-bottom:20px}
+.hero__title em{color:var(--gold);font-style:normal}
+.hero__sub{font-size:1.05rem;color:rgba(255,255,255,.75);margin-bottom:36px;max-width:500px;line-height:1.7}
+.hero__actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.hero__stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;background:rgba(255,255,255,.15);
+  border-radius:var(--radius-md);overflow:hidden;
+}
+.hero__stat{
+  background:rgba(255,255,255,.07);
+  padding:18px 16px;text-align:center;
+}
+.hero__stat-num{font-family:'Sora',sans-serif;font-size:1.6rem;font-weight:800;color:var(--white)}
+.hero__stat-label{font-size:.75rem;color:rgba(255,255,255,.6);margin-top:2px}
+.hero__mockup{
+  position:relative;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  aspect-ratio:4/3;
+  display:flex;align-items:center;justify-content:center;
+}
+.hero__mockup-placeholder{
+  width:100%;height:100%;
+  background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.03));
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:12px;color:rgba(255,255,255,.4);font-size:.9rem;
+}
+.mockup-icon{font-size:3rem}
+
+/* ============================================================
+   TRUST STRIP
+============================================================ */
+.trust-strip{
+  background:var(--green-50);
+  border-bottom:1px solid var(--gray-200);
+  padding:18px 0;
+}
+.trust-strip__inner{
+  display:flex;align-items:center;justify-content:center;
+  gap:48px;flex-wrap:wrap;
+}
+.trust-item{
+  display:flex;align-items:center;gap:8px;
+  font-size:.85rem;font-weight:600;color:var(--gray-600);
+}
+.trust-item svg{width:18px;height:18px;color:var(--green-500);flex-shrink:0}
+
+/* ============================================================
+   WHO THIS IS FOR
+============================================================ */
+.audience-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:16px;margin-top:48px;
+}
+.audience-card{
+  background:var(--white);
+  border:1.5px solid var(--gray-200);
+  border-radius:var(--radius-md);
+  padding:24px 20px;
+  transition:all .25s ease;
+  cursor:default;
+}
+.audience-card:hover{
+  border-color:var(--green-400);
+  box-shadow:var(--shadow-md);
+  transform:translateY(-3px);
+}
+.audience-card__icon{
+  width:44px;height:44px;
+  background:var(--green-100);
+  border-radius:var(--radius-sm);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;margin-bottom:14px;
+}
+.audience-card h3{font-size:1rem;margin-bottom:6px}
+.audience-card p{font-size:.85rem;color:var(--gray-600);line-height:1.5}
+
+/* ============================================================
+   WHY CHOOSE
+============================================================ */
+.why-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:24px;margin-top:48px;
+}
+.why-card{
+  background:var(--white);
+  border-radius:var(--radius-md);
+  padding:28px 24px;
+  border:1.5px solid var(--gray-200);
+  transition:all .25s ease;
+}
+.why-card:hover{border-color:var(--green-400);box-shadow:var(--shadow-md)}
+.why-card__num{
+  font-family:'Sora',sans-serif;font-size:2.5rem;font-weight:800;
+  color:var(--green-100);line-height:1;margin-bottom:16px;
+}
+.why-card h3{margin-bottom:8px;color:var(--gray-900)}
+.why-card p{font-size:.875rem;color:var(--gray-600);line-height:1.6}
+
+/* ============================================================
+   FEATURES
+============================================================ */
+.features-list{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:16px;margin-top:12px;
+}
+.feature-item{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:16px;background:var(--green-50);
+  border-radius:var(--radius-sm);
+  border:1px solid var(--green-100);
+}
+.feature-check{
+  width:22px;height:22px;flex-shrink:0;
+  background:var(--green-500);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.7rem;margin-top:1px;
+}
+.feature-item p{font-size:.875rem;font-weight:500;color:var(--gray-800)}
+
+/* ============================================================
+   ADMIN MOCKUP SECTION
+============================================================ */
+.admin-section{background:var(--green-900);color:var(--white);padding:96px 0}
+.admin-mockup{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  aspect-ratio:16/9;
+  display:flex;align-items:center;justify-content:center;
+}
+.admin-mockup-placeholder{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:12px;color:rgba(255,255,255,.35);font-size:.9rem;
+}
+.admin-points{margin-top:32px;display:flex;flex-direction:column;gap:16px}
+.admin-point{
+  display:flex;align-items:flex-start;gap:14px;
+}
+.admin-point__dot{
+  width:8px;height:8px;background:var(--gold);
+  border-radius:50%;flex-shrink:0;margin-top:7px;
+}
+.admin-point p{font-size:.95rem;color:rgba(255,255,255,.8)}
+.admin-point strong{color:var(--white)}
+
+/* ============================================================
+   PROCESS
+============================================================ */
+.process-steps{
+  display:grid;grid-template-columns:repeat(6,1fr);
+  gap:0;margin-top:56px;position:relative;
+}
+.process-steps::before{
+  content:'';position:absolute;
+  top:28px;left:calc(100%/12);right:calc(100%/12);
+  height:2px;background:var(--gray-200);z-index:0;
+}
+.process-step{
+  display:flex;flex-direction:column;align-items:center;
+  text-align:center;padding:0 12px;position:relative;z-index:1;
+}
+.process-step__circle{
+  width:56px;height:56px;border-radius:50%;
+  background:var(--white);border:2px solid var(--gray-200);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Sora',sans-serif;font-size:1.1rem;font-weight:800;
+  color:var(--green-500);margin-bottom:16px;
+  box-shadow:var(--shadow-sm);
+  transition:all .25s;
+}
+.process-step:hover .process-step__circle{
+  background:var(--green-500);color:#fff;border-color:var(--green-500);
+}
+.process-step h3{font-size:.9rem;margin-bottom:6px}
+.process-step p{font-size:.78rem;color:var(--gray-600);line-height:1.4}
+
+/* ============================================================
+   CASE STUDIES
+============================================================ */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.case-card{
+  border-radius:var(--radius-lg);overflow:hidden;
+  border:1.5px solid var(--gray-200);
+  transition:all .25s ease;
+}
+.case-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.case-card__img{
+  aspect-ratio:16/9;background:var(--gray-100);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gray-400);font-size:.85rem;border-bottom:1px solid var(--gray-200);
+}
+.case-card__body{padding:24px}
+.case-tag{
+  display:inline-block;
+  background:var(--green-100);color:var(--green-700);
+  font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 10px;border-radius:30px;margin-bottom:12px;
+}
+.case-card h3{font-size:1.05rem;margin-bottom:10px}
+.case-card__problem{font-size:.83rem;color:var(--gray-600);margin-bottom:12px;line-height:1.5}
+.case-result{
+  display:flex;align-items:center;gap:8px;
+  background:var(--green-50);border-radius:var(--radius-sm);
+  padding:10px 14px;
+}
+.case-result__num{
+  font-family:'Sora',sans-serif;font-size:1.3rem;font-weight:800;color:var(--green-600);
+}
+.case-result__label{font-size:.78rem;color:var(--gray-600)}
+
+/* ============================================================
+   TESTIMONIALS
+============================================================ */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.testi-card{
+  background:var(--white);
+  border:1.5px solid var(--gray-200);
+  border-radius:var(--radius-md);
+  padding:28px 24px;
+  transition:all .25s;
+}
+.testi-card:hover{border-color:var(--green-300);box-shadow:var(--shadow-md)}
+.testi-stars{color:var(--gold);font-size:1rem;margin-bottom:14px;letter-spacing:2px}
+.testi-text{
+  font-size:.9rem;color:var(--gray-700);
+  line-height:1.7;margin-bottom:20px;font-style:italic;
+}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{
+  width:44px;height:44px;border-radius:50%;
+  background:var(--green-500);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Sora',sans-serif;font-weight:700;color:#fff;font-size:.95rem;
+}
+.testi-name{font-weight:600;font-size:.9rem}
+.testi-role{font-size:.78rem;color:var(--gray-500)}
+
+/* ============================================================
+   PRICING
+============================================================ */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;align-items:start}
+.pricing-card{
+  border-radius:var(--radius-lg);
+  border:1.5px solid var(--gray-200);
+  overflow:hidden;transition:all .25s;
+}
+.pricing-card:hover{box-shadow:var(--shadow-lg)}
+.pricing-card--popular{
+  border-color:var(--green-500);
+  box-shadow:0 0 0 3px rgba(46,139,70,.12);
+}
+.pricing-card__badge{
+  background:var(--green-500);color:#fff;
+  text-align:center;font-size:.78rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;padding:6px;
+}
+.pricing-card__head{padding:28px 28px 20px}
+.pricing-card__name{font-family:'Sora',sans-serif;font-weight:700;font-size:1.1rem;margin-bottom:4px}
+.pricing-card__desc{font-size:.82rem;color:var(--gray-500);margin-bottom:20px}
+.pricing-card__price{display:flex;align-items:baseline;gap:4px}
+.pricing-card__amount{
+  font-family:'Sora',sans-serif;font-size:2.4rem;font-weight:800;color:var(--gray-900);
+}
+.pricing-card__period{font-size:.82rem;color:var(--gray-500)}
+.pricing-card__body{padding:0 28px 28px;border-top:1px solid var(--gray-100)}
+.pricing-features{list-style:none;margin-top:20px;display:flex;flex-direction:column;gap:10px}
+.pricing-features li{
+  display:flex;align-items:center;gap:10px;
+  font-size:.875rem;color:var(--gray-700);
+}
+.pricing-features li::before{
+  content:'✓';width:20px;height:20px;flex-shrink:0;
+  background:var(--green-100);color:var(--green-600);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:.7rem;font-weight:700;
+}
+.pricing-card__cta{margin-top:24px}
+
+/* ============================================================
+   FAQ
+============================================================ */
+.faq-list{max-width:760px;margin:48px auto 0;display:flex;flex-direction:column;gap:12px}
+.faq-item{
+  border:1.5px solid var(--gray-200);
+  border-radius:var(--radius-md);overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:none;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 24px;font-size:.95rem;font-weight:600;
+  color:var(--gray-800);text-align:left;transition:background .2s;
+}
+.faq-q:hover{background:var(--green-50)}
+.faq-q svg{flex-shrink:0;transition:transform .25s;color:var(--green-500)}
+.faq-item.open .faq-q svg{transform:rotate(45deg)}
+.faq-a{
+  display:none;padding:0 24px 20px;
+  font-size:.875rem;color:var(--gray-600);line-height:1.7;
+}
+.faq-item.open .faq-a{display:block}
+
+/* ============================================================
+   CTA SECTION
+============================================================ */
+.cta-section{
+  background:linear-gradient(135deg,var(--green-900),var(--green-700));
+  padding:96px 0;text-align:center;color:#fff;position:relative;overflow:hidden;
+}
+.cta-section::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at center,rgba(201,164,62,.1) 0%,transparent 60%);
+}
+.cta-section__inner{position:relative;z-index:1}
+.cta-section h2{color:#fff;margin-bottom:16px}
+.cta-section p{font-size:1.05rem;color:rgba(255,255,255,.7);margin-bottom:40px;max-width:520px;margin-left:auto;margin-right:auto}
+.cta-section__actions{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+
+/* ============================================================
+   FOOTER
+============================================================ */
+.footer{background:var(--green-900);color:rgba(255,255,255,.6);padding:60px 0 32px}
+.footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer__brand{margin-bottom:16px;font-family:'Sora',sans-serif;font-size:1.4rem;font-weight:800;color:#fff}
+.footer__brand span{color:var(--green-400)}
+.footer__tagline{font-size:.85rem;line-height:1.6;max-width:280px}
+.footer__head{font-size:.85rem;font-weight:700;color:#fff;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.footer__links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer__links a{font-size:.85rem;transition:color .2s}
+.footer__links a:hover{color:#fff}
+.footer__bottom{
+  border-top:1px solid rgba(255,255,255,.1);
+  padding-top:24px;display:flex;justify-content:space-between;align-items:center;
+  font-size:.78rem;
+}
+.footer__bottom a{color:rgba(255,255,255,.4)}
+.footer__bottom a:hover{color:#fff}
+
+/* ============================================================
+   FLOATING WA
+============================================================ */
+.wa-float{
+  position:fixed;bottom:28px;right:28px;z-index:999;
+  width:58px;height:58px;border-radius:50%;
+  background:#25D366;color:#fff;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,.4);
+  transition:transform .2s;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media(max-width:1024px){
+  .grid-2,.hero__grid{grid-template-columns:1fr;gap:40px}
+  .hero__mockup{display:none}
+  .audience-grid,.why-grid{grid-template-columns:repeat(2,1fr)}
+  .case-grid,.testi-grid,.pricing-grid{grid-template-columns:1fr}
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .process-steps{grid-template-columns:repeat(3,1fr);gap:32px}
+  .process-steps::before{display:none}
+  .footer__grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .nav__links,.nav__cta .btn-outline{display:none}
+  .section{padding:64px 0}
+  .hero{padding:64px 0 56px}
+  .hero__stats{grid-template-columns:repeat(2,1fr)}
+  .audience-grid,.why-grid,.process-steps{grid-template-columns:1fr}
+  .features-list{grid-template-columns:1fr}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .footer__grid{grid-template-columns:1fr}
+  .footer__bottom{flex-direction:column;gap:8px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo">Web<span>Mingo</span></a>
+    <ul class="nav__links">
+      <li><a href="#who">Who It's For</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="https://wa.me/917607770184" class="btn btn-outline">WhatsApp</a>
+      <a href="#contact" class="btn btn-primary">Free Consultation</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div>
+        <p class="eyebrow hero__eyebrow">Custom E-Commerce Development</p>
+        <h1 class="display hero__title">
+          Your Products.<br>Your Store.<br><em>Your Growth.</em>
+        </h1>
+        <p class="hero__sub">
+          We build custom e-commerce websites for Indian manufacturers, retailers and D2C brands — with full ownership, no monthly fees, and a powerful admin panel built for business owners.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn-gold btn-lg">Get Free Consultation →</a>
+          <a href="https://wa.me/917607770184" class="btn btn-white btn-lg">Chat on WhatsApp</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-num">100+</div>
+            <div class="hero__stat-label">Projects Delivered</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-num">Since 2016</div>
+            <div class="hero__stat-label">In Business</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-num">20+</div>
+            <div class="hero__stat-label">Cities Served</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-num">GST ✓</div>
+            <div class="hero__stat-label">Registered Company</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__mockup">
+        <div class="hero__mockup-placeholder">
+          <div class="mockup-icon">🖥️</div>
+          <span>E-Commerce Store Mockup</span>
+          <span style="font-size:.75rem;opacity:.6">Replace with actual screenshot</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="container">
+    <div class="trust-strip__inner">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        No Monthly Fees
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        100% Source Code Ownership
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        Start with 10% Booking
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        1 Year FREE Support
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        GST Registered Company
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHO THIS IS FOR -->
+<section class="section" id="who">
+  <div class="container">
+    <p class="eyebrow">Who This Is For</p>
+    <h2 class="heading" style="margin-top:12px;max-width:560px">
+      Built for every kind of growing Indian business
+    </h2>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <div class="audience-card__icon">🏭</div>
+        <h3>Manufacturers</h3>
+        <p>Sell direct to customers — B2B & B2C catalogs with bulk pricing.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">🏪</div>
+        <h3>Retailers</h3>
+        <p>Move your physical store online — fast setup, easy management.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">📦</div>
+        <h3>Wholesalers</h3>
+        <p>Tiered pricing, bulk orders and customer account management.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">👗</div>
+        <h3>Fashion & Garments</h3>
+        <p>Size, colour & variant-ready storefronts with rich product pages.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">🌿</div>
+        <h3>Cosmetics & Herbal</h3>
+        <p>Subscription, repeat-order and ingredient-focused product pages.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">💍</div>
+        <h3>Jewellery</h3>
+        <p>High-trust checkout, zoom-ready images and secure payments.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">🛋️</div>
+        <h3>Furniture & Home Decor</h3>
+        <p>Rich media, room scenes and EMI-friendly checkout for big-ticket items.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">🍱</div>
+        <h3>Food & FMCG</h3>
+        <p>Subscription orders, expiry tracking and pan-India delivery setup.</p>
+      </div>
+      <div class="audience-card">
+        <div class="audience-card__icon">⚙️</div>
+        <h3>Industrial & B2B</h3>
+        <p>Quote requests, catalog ordering and distributor account portals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="section section--alt" id="features">
+  <div class="container">
+    <p class="eyebrow">Why Web Mingo</p>
+    <h2 class="heading" style="margin-top:12px;max-width:520px">
+      Not just a website. A business asset.
+    </h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-card__num">01</div>
+        <h3>100% Custom Development</h3>
+        <p>Built for your business from scratch — not a theme or template that every other store is using.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__num">02</div>
+        <h3>No Monthly Fees. Ever.</h3>
+        <p>One-time investment. No Shopify subscription, no per-transaction cuts, no platform dependency.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__num">03</div>
+        <h3>Full Source Code Ownership</h3>
+        <p>You own everything — the code, the data, the design. Take it anywhere, anytime.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__num">04</div>
+        <h3>Start with Just 10%</h3>
+        <p>Pay only ₹2,500 to book your slot. Rest in easy milestones tied to project delivery.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__num">05</div>
+        <h3>1 Year FREE Support</h3>
+        <p>A real team available after launch — not a ticketing system that disappears after handover.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__num">06</div>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden charges. No surprise invoices. What we quote is what you pay.</p>
+      </div>
+    </div>
+
+    <!-- Feature Tags -->
+    <div style="margin-top:48px">
+      <p style="font-size:.9rem;font-weight:600;color:var(--gray-600);margin-bottom:20px">Everything included as standard —</p>
+      <div class="features-list">
+        <div class="feature-item"><div class="feature-check">✓</div><p>Mobile-Friendly Responsive Design</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>Payment Gateway (Razorpay / PhonePe / UPI)</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>Unlimited Products & Categories</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>Order & Inventory Management</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>WhatsApp & SMS Notifications</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>Coupon & Discount Management</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>GST-Compliant Invoicing</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>Sales Reports & Analytics Dashboard</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>Shipping & Courier Integration</p></div>
+        <div class="feature-item"><div class="feature-check">✓</div><p>Basic SEO Configuration</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMIN SECTION -->
+<section class="admin-section">
+  <div class="container">
+    <div class="grid-2">
+      <div>
+        <p class="eyebrow" style="color:var(--gold-light)">Admin Dashboard</p>
+        <h2 class="heading" style="color:#fff;margin-top:12px">
+          Run your entire store from one clean screen
+        </h2>
+        <p style="color:rgba(255,255,255,.65);margin-top:16px;line-height:1.7">
+          No technical knowledge needed. Orders, products, customers and reports — all in one dashboard built for business owners, not developers.
+        </p>
+        <div class="admin-points">
+          <div class="admin-point">
+            <div class="admin-point__dot"></div>
+            <p><strong>Real-time sales & order analytics</strong> — see exactly what's happening in your store</p>
+          </div>
+          <div class="admin-point">
+            <div class="admin-point__dot"></div>
+            <p><strong>One-click inventory updates</strong> — manage thousands of products effortlessly</p>
+          </div>
+          <div class="admin-point">
+            <div class="admin-point__dot"></div>
+            <p><strong>Team access with roles</strong> — give staff the right access, nothing more</p>
+          </div>
+          <div class="admin-point">
+            <div class="admin-point__dot"></div>
+            <p><strong>Automated low-stock alerts</strong> — never run out of bestsellers</p>
+          </div>
+        </div>
+        <div style="margin-top:36px">
+          <a href="#contact" class="btn btn-gold btn-lg">See a Live Demo →</a>
+        </div>
+      </div>
+      <div class="admin-mockup">
+        <div class="admin-mockup-placeholder">
+          <div style="font-size:3rem">📊</div>
+          <span>Admin Panel Screenshot</span>
+          <span style="font-size:.75rem">Replace with actual dashboard image</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <div class="container" style="text-align:center">
+    <p class="eyebrow" style="justify-content:center">How We Work</p>
+    <h2 class="heading" style="margin-top:12px">From first call to launch — in 6 clear steps</h2>
+    <p style="color:var(--gray-600);margin-top:12px;max-width:500px;margin-left:auto;margin-right:auto">
+      No guesswork. No radio silence. You always know what's happening and when.
+    </p>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="process-step__circle">1</div>
+        <h3>Requirement</h3>
+        <p>We understand your business, goals and catalog</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__circle">2</div>
+        <h3>UI Design</h3>
+        <p>Custom design crafted for your brand identity</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__circle">3</div>
+        <h3>Development</h3>
+        <p>Built on a scalable, secure platform</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__circle">4</div>
+        <h3>Testing</h3>
+        <p>QA across devices, browsers and payments</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__circle">5</div>
+        <h3>Launch</h3>
+        <p>Go live with confidence and team training</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__circle">6</div>
+        <h3>Support</h3>
+        <p>1 year of dedicated post-launch assistance</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="section section--alt" id="case-studies">
+  <div class="container">
+    <p class="eyebrow">Real Results</p>
+    <h2 class="heading" style="margin-top:12px">Businesses that went online with Web Mingo</h2>
+    <div class="case-grid">
+      <div class="case-card">
+        <div class="case-card__img">📸 Store Screenshot / Product Image</div>
+        <div class="case-card__body">
+          <span class="case-tag">Fashion & Apparel</span>
+          <h3>Chikankaari Apparel Brand</h3>
+          <p class="case-card__problem">No online presence — 100% offline, losing customers to competitors with websites.</p>
+          <div class="case-result">
+            <div class="case-result__num">3.1×</div>
+            <div class="case-result__label">increase in monthly orders after launch</div>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-card__img">📸 Store Screenshot / Product Image</div>
+        <div class="case-card__body">
+          <span class="case-tag">Furniture Manufacturer</span>
+          <h3>Custom Furniture Exporter</h3>
+          <p class="case-card__problem">Manual quote requests over email — slow, messy and losing leads every week.</p>
+          <div class="case-result">
+            <div class="case-result__num">60%</div>
+            <div class="case-result__label">faster quote turnaround with automation</div>
+          </div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-card__img">📸 Store Screenshot / Product Image</div>
+        <div class="case-card__body">
+          <span class="case-tag">Food & FMCG</span>
+          <h3>Heritage Biryani Brand</h3>
+          <p class="case-card__problem">Paying heavy commission to third-party food apps — margins shrinking fast.</p>
+          <div class="case-result">
+            <div class="case-result__num">₹0</div>
+            <div class="case-result__label">commission on 1,800+ direct orders</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">Client Voices</p>
+    <h2 class="heading" style="margin-top:12px">What business owners say</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Web Mingo built exactly what we needed — no unnecessary features, just a store that actually sells. Support after launch has been excellent."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RK</div>
+          <div>
+            <div class="testi-name">Rohit Kapoor</div>
+            <div class="testi-role">Founder, Apparel Brand</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Our old website was slow and hard to manage. The new admin panel means my team updates products without calling a developer every time."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SM</div>
+          <div>
+            <div class="testi-name">Sana Mirza</div>
+            <div class="testi-role">Director, Cosmetics Retailer</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Transparent pricing, no surprises, delivered on time. As a manufacturer, the quote-request feature alone paid for the entire project."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">VP</div>
+          <div>
+            <div class="testi-name">Vikram Patil</div>
+            <div class="testi-role">MD, Furniture Manufacturing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section section--alt" id="pricing">
+  <div class="container">
+    <p class="eyebrow">Pricing</p>
+    <h2 class="heading" style="margin-top:12px">Simple, transparent packages</h2>
+    <p style="color:var(--gray-600);margin-top:12px;max-width:500px">
+      No hidden charges. Start with just 10% booking — rest in easy milestones.
+    </p>
+    <div class="pricing-grid">
+
+      <!-- STARTER -->
+      <div class="pricing-card">
+        <div class="pricing-card__head">
+          <div class="pricing-card__name">Starter</div>
+          <div class="pricing-card__desc">For businesses launching their first online store</div>
+          <div class="pricing-card__price">
+            <div class="pricing-card__amount">₹24,999</div>
+            <div class="pricing-card__period">+ hosting</div>
+          </div>
+        </div>
+        <div class="pricing-card__body">
+          <ul class="pricing-features">
+            <li>Up to 100 products</li>
+            <li>Mobile-friendly custom design</li>
+            <li>Payment gateway integration</li>
+            <li>Basic admin dashboard</li>
+            <li>Order management</li>
+            <li>3 months support</li>
+          </ul>
+          <div class="pricing-card__cta">
+            <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BUSINESS -->
+      <div class="pricing-card pricing-card--popular">
+        <div class="pricing-card__badge">Most Popular</div>
+        <div class="pricing-card__head">
+          <div class="pricing-card__name">Business</div>
+          <div class="pricing-card__desc">For growing businesses that need full control</div>
+          <div class="pricing-card__price">
+            <div class="pricing-card__amount">₹59,999</div>
+            <div class="pricing-card__period">+ hosting</div>
+          </div>
+        </div>
+        <div class="pricing-card__body">
+          <ul class="pricing-features">
+            <li>Unlimited products</li>
+            <li>Fully custom UI design</li>
+            <li>Inventory & order management</li>
+            <li>GST invoicing built-in</li>
+            <li>WhatsApp integration</li>
+            <li>Courier API integration</li>
+            <li>Advanced reports & analytics</li>
+            <li>6 months priority support</li>
+          </ul>
+          <div class="pricing-card__cta">
+            <a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ENTERPRISE -->
+      <div class="pricing-card">
+        <div class="pricing-card__head">
+          <div class="pricing-card__name">Enterprise</div>
+          <div class="pricing-card__desc">For large catalogs, multi-vendor or B2B platforms</div>
+          <div class="pricing-card__price">
+            <div class="pricing-card__amount">Custom</div>
+            <div class="pricing-card__period">tailored quote</div>
+          </div>
+        </div>
+        <div class="pricing-card__body">
+          <ul class="pricing-features">
+            <li>Multi-vendor / marketplace</li>
+            <li>Advanced reporting & analytics</li>
+            <li>Dedicated account manager</li>
+            <li>Custom API integrations</li>
+            <li>ERP / CRM connectivity</li>
+            <li>12 months support</li>
+          </ul>
+          <div class="pricing-card__cta">
+            <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Talk To Us</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Milestone Note -->
+    <div style="margin-top:32px;background:var(--green-50);border:1.5px solid var(--green-100);border-radius:var(--radius-md);padding:20px 24px;display:flex;align-items:center;gap:16px;max-width:700px;margin-left:auto;margin-right:auto">
+      <div style="font-size:1.5rem">💡</div>
+      <p style="font-size:.875rem;color:var(--gray-700)">
+        <strong>Easy milestone payments:</strong> Start with just 10% booking amount. Pay in stages as your project progresses — no upfront burden.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:0">
+      <p class="eyebrow" style="justify-content:center">FAQ</p>
+      <h2 class="heading" style="margin-top:12px">Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">
+          How long does it take to build my store?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="faq-a">Most projects go live in 3–5 weeks depending on catalog size and customisation. We give you an exact timeline after the requirement call.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          Can I manage the website myself after launch?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="faq-a">Yes. The admin dashboard is built for business owners, not developers. We include hands-on training so your team is fully independent from day one.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          What payment gateways do you support?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="faq-a">UPI, credit/debit cards, netbanking, wallets and Cash on Delivery — through Razorpay, PhonePe, CashFree, CC Avenue, or your bank gateway.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          Is hosting included in the price?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="faq-a">Hosting setup is included at launch. Ongoing hosting is charged separately based on your requirements — we'll recommend the right plan for your catalog size and traffic.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          What if I want to add features later?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="faq-a">Every store is built on a scalable architecture from day one — adding products, new features or sales channels later is straightforward, not a rebuild.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          Do you work with businesses outside Delhi/NCR?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="faq-a">Yes — we work with clients across India remotely. We've delivered projects in 20+ cities including Surat, Ahmedabad, Jaipur, Lucknow, Patna and more.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="container">
+    <div class="cta-section__inner">
+      <p class="eyebrow" style="justify-content:center;color:var(--gold-light)">Let's Build Together</p>
+      <h2 class="heading" style="margin-top:12px;font-size:clamp(1.8rem,3vw,2.6rem)">
+        Ready to take your business online?
+      </h2>
+      <p>Book a free 20-minute consultation. Get a clear plan, timeline and quote — no obligation, no sales pressure.</p>
+      <div class="cta-section__actions">
+        <a href="tel:+917607770184" class="btn btn-gold btn-lg">📞 Call +91 76077 70184</a>
+        <a href="https://wa.me/917607770184" class="btn btn-wa btn-lg">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Us
+        </a>
+        <a href="mailto:business@webmingo.com" class="btn btn-white btn-lg">✉️ Email Us</a>
+      </div>
+      <p style="margin-top:24px;font-size:.82rem;color:rgba(255,255,255,.4)">
+        iThum IT Park, Sector 62, Noida &nbsp;|&nbsp; GST: 09AABCW9183A1Z7 &nbsp;|&nbsp; Est. 2016
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">Web<span>Mingo</span></div>
+        <p class="footer__tagline">Custom e-commerce website development for manufacturers, retailers and D2C brands across India. Est. 2016.</p>
+      </div>
+      <div>
+        <div class="footer__head">Company</div>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__head">Services</div>
+        <ul class="footer__links">
+          <li><a href="#">E-Commerce Websites</a></li>
+          <li><a href="#">Education Portals / LMS</a></li>
+          <li><a href="#">Mobile Applications</a></li>
+          <li><a href="#">SEO & Digital Marketing</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__head">Contact</div>
+        <ul class="footer__links">
+          <li><a href="tel:+917607770184">+91 76077 70184</a></li>
+          <li><a href="tel:+917068401234">+91 70684 01234</a></li>
+          <li><a href="mailto:business@webmingo.com">business@webmingo.com</a></li>
+          <li><a href="#">iThum IT Park, Sector 62, Noida</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Web Mingo IT Solutions Pvt. Ltd. All rights reserved.</span>
+      <span>GST: 09AABCW9183A1Z7</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WA BUTTON -->
+<button class="wa-float" onclick="window.open('https://wa.me/917607770184','_blank')" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</button>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.closest('.faq-item');
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!isOpen)item.classList.add('open');
+  });
+});
+
+// Nav active link highlight on scroll
+const sections=document.querySelectorAll('section[id]');
+const navLinks=document.querySelectorAll('.nav__links a');
+window.addEventListener('scroll',()=>{
+  let current='';
+  sections.forEach(s=>{
+    if(window.scrollY>=s.offsetTop-100)current=s.getAttribute('id');
+  });
+  navLinks.forEach(a=>{
+    a.style.color=a.getAttribute('href')==='#'+current?'var(--green-500)':'';
+  });
+});
+</script>
+</body>
+</html>

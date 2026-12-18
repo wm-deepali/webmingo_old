@@ -1,0 +1,636 @@
+</IfModule><!DOCTYPE html>
+<html lang="zxx">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="description" content="">
+<meta name="author" content="">
+<link rel="icon" href="favicon.ico">
+<title>Welcome to Web Mingo | Website Development Company</title>
+<link rel="stylesheet" href="http://webmingo.com/front/css/bootstrap.min.css">
+<link rel="stylesheet" href="http://webmingo.com/front/css/style.css">
+<link rel="stylesheet" href="http://webmingo.com/front/css/animate.css">
+<link rel="stylesheet" href="http://webmingo.com/front/owlcarousel/front/owl.carousel.min.css">
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.css">
+<!-- <link rel="stylesheet" href="http://webmingo.com/front/owlcarousel/front/owl.theme.default.min.css"> -->
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.theme.css">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css">
+<link rel="stylesheet" href="http://webmingo.com/front/font/flaticon.css">
+<link rel="stylesheet" href="http://webmingo.com/front/css/bootstrap.offcanvas.min.css">
+<link rel="stylesheet" href="http://webmingo.com/front/web-fonts/css/fontawesome-all.min.css">
+<link rel="stylesheet" href="http://webmingo.com/front/css/responsive.css">
+<link rel="stylesheet" href="http://webmingo.com/front/css/bx.css">
+<link rel="stylesheet" href="http://webmingo.com/front/css/webmingo_css.css"/>
+<!-- <script src="http://webmingo.com/front/js/jquery.min.js"></script>-->
+</head>
+<body data-spy="scroll" data-offset="80">
+<div class="top-header-wrap">
+<div class="container clearfix">
+<div class="header-contact">
+<ul class="fa-ul">
+<li class="mail">
+<a href="mailto:business@webmingo.com">
+<i class="fa-li fa fa-envelope-o fa-lg" aria-hidden="true"></i>
+<span class="hidden-xs">business@webmingo.com</span>
+</a>
+</li>
+<li class="contact">
+<a href="tel:+917607770184">
+<span class="hidden-xs"><span itemprop="telephone">+91-7607770184</span></span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="main-header">
+<div class="top-header-nav-cs">
+<div class="container">
+<nav class="navbar navbar-expand-lg">
+<div class="overlay"></div>
+<a class="navbar-brand mr-auto logo-header" href="http://webmingo.com/front/index"></a>
+<button class="menu-btn-span-bar ml-auto" type="button" id="navbarSideButton">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="navbar-side" id="navbarSide">
+<ul class="navbar-nav ml-auto">
+<li class="nav-item"> <a class="nav-link" href="http://webmingo.com/front/index">HOME</a> </li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="dropdown00" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">COMPANY PROFILE</a>
+<div class="dropdown-menu" aria-labelledby="dropdown00">
+<a class="dropdown-item" href="http://webmingo.com/front/about_us">ABOUT US</a>
+<a class="dropdown-item" href="http://webmingo.com/front/our_expert">OUR EXPERT</a>
+<a class="dropdown-item" href="http://webmingo.com/front/life_at_webmingo">LIFE @ WEBMINGO</a>
+</div>
+</li>
+<li class="dropdown mega-dropdown nav-item">
+<a href="#" class="dropdown-toggle nav-link" id="dropdown02" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown">SERVICES <span class="caret"></span></a>
+<div class="dropdown-menu mega-dropdown-menu" aria-labelledby="dropdown02">
+<h5 class="head-mega-tittle">our <span>services</span></h5>
+<div class="row justify-content-md-center main-mega-a-service">
+<a href="http://webmingo.com/front/web_designing"> <i class="fab fa-html5"></i> Web Desigining </a>
+<a href="http://webmingo.com/front/ecommerce_development"> <i class="flaticon-badge"></i> Ecommerce &amp;CMS </a>
+<a href="http://webmingo.com/front/digital_marketing"> <i class="fa fa-search"></i> Digital Marketing </a>
+<a href="http://webmingo.com/front/design_and_branding"> <i class="flaticon-pie-chart"></i> Design &amp;Branding </a>
+<a href="http://webmingo.com/front/erp_and_crm_softwares"> <i class="flaticon-piggy-bank-1"></i> ERP &amp;CRM Softwares </a>
+<a href="http://webmingo.com/front/mobile_app_development"> <i class="fab fa-android"></i> Mobile App Developement </a>
+<a href="http://webmingo.com/front/shopify_and_wordpress_development"> <i class="fa fa-globe"></i> Shopify &amp;Wordpress Development </a>
+</div>
+</div>
+</li>
+<li class="nav-item"> <a class="nav-link" href="http://webmingo.com/front/our_works">OUR WORKS</a> </li>
+<li class="nav-item"> <a class="nav-link" href="http://webmingo.com/front/contact">CONTACT US</a> </li>
+<li class="nav-item header-login-btn"> <a href="http://webmingo.com/front/get_quote">GET A QUOTE</a>
+</li>
+<li class="nav-item header-regsiter-btn"> <a class="wow fadeInUp" href="http://webmingo.com/front/enquiry">ENQUIRY</a> </li>
+</ul>
+</div>
+</nav>
+</div>
+</div>
+</div><section class="welcome-area">
+<!-- ***** Wellcome Area Background Start ***** -->
+<div class="welcome-bg" data-bg="http://webmingo.com/front/img/welcome.jpg" style="background-image: url(front/img/welcome.jpg);">
+<img src="http://webmingo.com/front/img/bg-bottom.svg" alt="">
+</div>
+<!-- ***** Wellcome Area Background End ***** -->
+<!-- ***** Wellcome Area Content Start ***** -->
+<div class="welcome-content">
+<div class="container">
+<div class="row">
+<div class="col-lg-8 col-md-12 col-sm-12 col-xs-12 align-self-center">
+<h1>We're the India's leading website design & development company</h1>
+<p class="text-left p-produce">Web Designing | Ecommerce | Digital Marketing | Erp & Crm</p>
+</div>
+<div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 align-self-center">
+<div class="apps">
+<div class="container-fluid">
+<div class="row">
+<div class="col-lg-12 col-xs-12 bg_white" id="enquiry-bxx">
+<div class="enq-form-head">
+<h3>Request a Quote</h3>
+</div>
+<div class="registrationForm">
+<form action="http://webmingo.com//admin/get_quote" method="post" enctype="multipart/form-data">
+<div class="form-group">
+<input type="text" class="form-control7" name="name" id="name" required="" placeholder="Enter Your Name*" pattern="[a-zA-Z\s]+">
+</div>
+<div class="form-group">
+<input type="text" class="form-control7" name="email" id="email_id" placeholder="Enter Your Email*" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,5}$" required="">
+</div>
+<div class="form-group">
+<input type="text" class="form-control7" name="mobile" id="mobile" required="" placeholder="Enter Your Mobile Number*" pattern="[789][0-9]{9}" data-toggle="tooltip" title="Enter 10 Digit Mobile Number!">
+</div>
+<div class="form-group">
+<select class="form-control7" required name="website[]">
+<option value="">Select Services</option>
+<option>Static Website</option>
+<option>Dynamic Website</option>
+<option>E-Commerce Website</option>
+<option>News/Classified Portals</option>
+<option>School Management Software</option>
+<option>WordPress Installation</option>
+<option>Digital Marketing</option>
+<option>Bulk SMS</option>
+</select>
+</div>
+<div class="form-group">
+<textarea cols="2" rows="3" class="form-control7" name="about" placeholder="Describe Your Project*" required></textarea>
+</div>
+<div class="submitBtn">
+<button type="submit" class="btn btn-primary" name="submit">Get Quote Now</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ***** Wellcome Area Content End ***** -->
+</section>
+<section class="bg-gray padding140-0-100">
+<div class="container">
+<!--===================== Partner ========================-->
+<div class="partner animatedParent">
+<h5>Trusted by 1500+ happy customers worldwide</h5>
+<div id="owl-demo" class="owl-carousel partner-slider">
+<div class="item orange"><div class="product-item">
+<a class="fancybox" rel="ligthbox" href="http://webmingo.com/front/images/nitya-black-red-designer-kurti.jpg">
+<img src="http://webmingo.com/front/img/client/brand1.png" class="img-responsive"/>
+</a>
+</div></div>
+<div class="item darkCyan"><div class="product-item">
+<a href="#">
+<img src="http://webmingo.com/front/img/client/brand2.png" class="img-responsive"/>
+</a>
+</div></div>
+<div class="item yellow"><div class="product-item">
+<a href="#">
+<img src="http://webmingo.com/front/img/client/brand3.png" class="img-responsive"/>
+</a>
+</div></div>
+<div class="item forestGreen"><div class="product-item">
+<a href="#">
+<img src="http://webmingo.com/front/img/client/brand4.png" class="img-responsive"/>
+</a>
+</div></div>
+<div class="item orange"><div class="product-item">
+<a href="#">
+<img src="http://webmingo.com/front/img/client/brand5.png" class="img-responsive"/>
+</a>
+</div></div>
+<div class="item yellow"><div class="product-item">
+<a href="#">
+<img src="http://webmingo.com/front/img/client/brand3.png" class="img-responsive"/>
+</a>
+</div></div>
+</div>
+</div>
+<!-- why choose section -->
+<section class="why-choose-section xs-section-padding">
+<div class="container">
+<div class="row">
+<div class="col-md-4 mx-auto">
+<div class="xs-heading wow fadeIn">
+<h2 class="heading-sub-title">Web Mingo</h2>
+<h3 class="heading-title">WHY <span>CHOOSE US</span></h3>
+</div><!-- .xs-heading END -->
+</div>
+</div><!-- .row END -->
+<div class="row">
+<div class="col-lg-4 col-md-6">
+<div class="why-choose-us-block wow fadeInUp">
+<div class="choose-us-img">
+<img src="http://webmingo.com/front/img/choose-us-7.png" alt="Web Mingo">
+</div>
+<h4 class="xs-title">Affordable Costing</h4>
+<p>Our goal is to provide affordable web design to individuals & small businesses.</p>
+</div><!-- .why-choose-us-block END -->
+</div>
+<div class="col-lg-4 col-md-6">
+<div class="why-choose-us-block wow fadeInUp" data-wow-duration="1.5s">
+<div class="choose-us-img">
+<img src="http://webmingo.com/front/img/choose-us-2.png" alt="Web Mingo">
+</div>
+<h4 class="xs-title">Safe and Secured</h4>
+<p>Assume responsibility for each other and for our customers. Focus on output</p>
+</div><!-- .why-choose-us-block END -->
+</div>
+<div class="col-lg-4 col-md-6 hidden-768 ">
+<div class="why-choose-us-block wow fadeInUp" data-wow-duration="2s">
+<div class="choose-us-img">
+<img src="http://webmingo.com/front/img/choose-us-3.png" alt="Web Mingo">
+</div>
+<h4 class="xs-title">Our Dedicated Support</h4>
+<p>Respond to our customers Clearly communicate mutual intentions and expectations.</p>
+</div><!-- .why-choose-us-block END -->
+</div>
+</div>
+</div><!-- .container END -->
+</section><!-- END why choose section -->
+</div>
+</section>
+<section id="services" class="defineFloat servicSet">
+<div class="container">
+<div class="row">
+<div class="col-sm-12 col-xs-12 serviceSubHeading subHeadingHorizontal">
+<h4>SERVICES</h4>
+</div>
+<div class="col-sm-12 col-xs-12">
+<div class="defineFloat serviceOuter">
+<div class="col-sm-12 col-xs-12 sbHeading wow fadeInUp" style="animation-duration: 2.5s;">
+<h2 class="">RESULTS DRIVEN DIGITAL SOLUTIONS</h2>
+<span>From idea to design, development and marketing, we achieve results for our clients and grow your business.</span> </div>
+<div class="col-sm-12 col-xs-12 noPad serviceBlocks">
+<div class=" col-lg-4 col-md-6 col-sm-6 col-xs-6 sbInner wow fadeInUp" style="animation-duration: 2.5s;">
+<div class="sbInImage"> <img src="http://webmingo.com/front/img/service1.png" class="img-responsive" alt=""/> </div>
+<h3>LOGO & IDENTITY <br>DESIGN</h3>
+<p>Our innovative, eye-catching, and fully customized logo and identity designs speak your brand’s voice, increase credibility, and enhance your overall corporate image substantially.</p>
+</div>
+<div class=" col-lg-4 col-md-6 col-sm-6 col-xs-6 sbInner wow fadeInUp" style="animation-duration: 2.5s;">
+<div class="sbInImage"> <img src="http://webmingo.com/front/img/service2.png" class="img-responsive" alt=""/> </div>
+<h3>GRAPHIC<br> DESIGN</h3>
+<p>Let us translate your thoughts into creative, high-quality, and versatile graphic designs to create a strong visual impact, reposition your brand, and help you stand out from your competition.</p>
+</div>
+<div class=" col-lg-4 col-md-6 col-sm-6 col-xs-6 sbInner wow fadeInUp" style="animation-duration: 2.5s;">
+<div class="sbInImage"> <img src="http://webmingo.com/front/img/service3.png" class="img-responsive" alt=""/> </div>
+<h3>CUSTOM<br> WEB DESIGN</h3>
+<p>With our tailor-made, mobile-friendly, and aesthetically pleasing websites, you can easily create a compelling and effective online presence while converting visitors into customers.</p>
+</div>
+<div class=" col-lg-4 col-md-6 col-sm-6 col-xs-6 sbInner wow fadeInUp" style="animation-duration: 2.5s;">
+<div class="sbInImage"> <img src="http://webmingo.com/front/img/service4.png" class="img-responsive" alt=""/> </div>
+<h3>RESPONSIVE<br> WEB DESIGN</h3>
+<p>We build dynamic websites with simple, clean, and device-independent user interfaces to ensure optimal browsing experience, wider outreach, and greater business value.</p>
+</div>
+<div class="col-lg-4 col-md-6 col-sm-6 col-xs-6 sbInner wow fadeInUp" style="animation-duration: 2.5s;">
+<div class="sbInImage"> <img src="http://webmingo.com/front/img/service5.png" class="img-responsive" alt=""/> </div>
+<h3>WEB APPLICATION<br> DEVELOPMENT</h3>
+<p>Get data-driven, highly functional, and cross-platform web applications built from scratch to ensure seamless integration, uninterrupted workflow, and maximum user-friendliness.</p>
+</div>
+<div class=" col-lg-4 col-md-6 col-sm-6 col-xs-6 sbInner wow fadeInUp" style="animation-duration: 2.5s;">
+<div class="sbInImage service6"> </div>
+<div class="sbInImage"> <img src="http://webmingo.com/front/img/service6.png" class="img-responsive" alt=""/> </div>
+<h3>PHP <br>DEVELOPMENT</h3>
+<p>Make the most of today’s go-to web programming language i.e. PHP with our goal-oriented solutions that help achieve scalability, robustness, and maximum performance.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 col-xs-12 noPad text-center serviceInterstedOuter"> <div class="col-sm-12 col-xs-12 noPad text-center serviceIntersted">
+<div class="siInner">
+<h2>INTERESTED IN OUR SERVICES?</h2>
+<p>Get a <a href="request-for-proposal.php" class="hoverColor" title="FREE Proposal">FREE Proposal</a> on how we can help with your next project.</p>
+</div>
+</div>
+<a class="btn btn-default greyButton custonPageBtn wow fadeInLeft" style="animation-duration: 2s;" href="request-for-proposal.php">ENQUIRE NOW</a>
+</div>
+</div>
+</div>
+</section>
+<div class="clearfix"></div>
+<section id="Portfolio" class="defineFloat portSet newPortDesign">
+<div class="container">
+<div class="row">
+<div class="col-sm-12 col-xs-12 portHeading">
+<h2>OUR WORK</h2>
+</div>
+<div class="homePortfolio col-sm-12 col-xs-12">
+<ul id="slideshowFirstD">
+<!-- 1 -->
+<li class="contentBox sliderContent counter1 active">
+<div class="row contentul">
+<ul class="col-sm-8">
+<li><img src="http://webmingo.com/front/img/lg18.jpg" alt="" class="img-responsive"></li>
+</ul>
+<div class="col-sm-4">
+<div class="innerLeftPart">
+<h4>Nafees Nursery</h4>
+<h5>Plant Exporter & Supplier</h5>
+<p>Nafees Nursery Exporter & Importer is a plant production center engaged in the nursery plant production fully quality.</p>
+<div class="clientTtile">Type</div>
+<div class="clientName">Designing & Development</div>
+<div class="view-btn"><a href="#" class="btn btn-primary">View Project</a></div>
+</div>
+</div>
+</div>
+</li>
+<li class="contentBox sliderContent counter1 active">
+<div class="row contentul">
+<ul class="col-sm-8">
+<li><img src="http://webmingo.com/front/img/03.jpg" alt="" class="img-responsive"></li>
+</ul>
+<div class="col-sm-4">
+<div class="innerLeftPart">
+<h4>P-Quick</h4>
+<h5>Recharge Portal</h5>
+<p>P-Quick is one stop Solution for all your Recharge and Bill Payment needs. Apart from this services. </p>
+<div class="clientTtile">Type</div>
+<div class="clientName">Recharge & Ecommerce Website</div>
+<div class="view-btn"><a href="#" class="btn btn-primary">View Project</a></div>
+</div>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<div class="clearfix"></div>
+<section class="portfolio">
+<h5 class="port-head">Our Works</h5>
+<div class="section-content">
+<div class="portfolio-carousel owl-carousel">
+<div class="item">
+<a href="portfolio.php">
+<img src="http://webmingo.com/front/img/product-1.jpg" alt="image" class="img-responsive">
+<div class="portfolio-info">
+<span>Plants &amp;Nursery</span>
+<h3>Nafees Nursery</h3>
+<p>Nafees Nursery Exporter & Importer is a plant production center engaged in the nursery plant production fully quality control.</p>
+</div>
+</a>
+</div>
+<div class="item">
+<a href="portfolio.php">
+<img src="http://webmingo.com/front/img/product-2.jpg" alt="image" class="img-responsive">
+<div class="portfolio-info">
+<span>Recharge &amp;Ecommerce </span>
+<h3>Pay Quick</h3>
+<p>P-Quick is one stop Solution for all your Recharge and Bill Payment needs. Apart from this services.</p>
+</div>
+</a>
+</div>
+<div class="item">
+<a href="portfolio.php">
+<img src="http://webmingo.com/front/img/product-3.jpg" alt="TextLab" class="img-responsive">
+<div class="portfolio-info">
+<span>SMS Marketing</span>
+<h3>TextLab</h3>
+<p>Textlab’s launch in India marks its first such expansion into international markets.</p>
+</div>
+</a>
+</div>
+<div class="item">
+<a href="#">
+<img src="http://webmingo.com/front/img/product-1.jpg" alt="Nafees Nursery" class="img-responsive">
+<div class="portfolio-info">
+<span>Plants &amp;Nursery</span>
+<h3>Nafees Nursery</h3>
+<p>Nafees Nursery Exporter & Importer is a plant production center engaged in the nursery plant production fully quality control.</p>
+</div>
+</a>
+</div>
+<div class="item">
+<a href="#">
+<img src="http://webmingo.com/front/img/product-2.jpg" alt="Pay Quick" class="img-responsive">
+<div class="portfolio-info">
+<span>Recharge &amp;Ecommerce </span>
+<h3>Pay Quick</h3>
+<p>P-Quick is one stop Solution for all your Recharge and Bill Payment needs. Apart from this services.</p>
+</div>
+</a>
+</div>
+<div class="item">
+<a href="#">
+<img src="http://webmingo.com/front/img/product-3.jpg" alt="TextLab" class="img-responsive">
+<div class="portfolio-info">
+<span>SMS Marketing</span>
+<h3>TextLab</h3>
+<p>Textlab’s launch in India marks its first such expansion into international markets.</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</section>
+<div class="clearfix"></div>
+<div class="row m0 funfacts_ab">
+<div class="container">
+<div class="row">
+<div class="col-sm-3 fact">
+<div class="row">
+<h3><span class="counter">98</span>%</h3>
+<h5>Client Retention</h5>
+</div>
+</div>
+<!--Fact-->
+<div class="col-sm-3 fact">
+<div class="row">
+<h3><span class="counter">10</span></h3>
+<h5>Years of Service</h5>
+</div>
+</div>
+<!--Fact-->
+<div class="col-sm-3 fact">
+<div class="row">
+<h3><span class="counter">5000</span>+</h3>
+<h5>Services Delivered</h5>
+</div>
+</div>
+<!--Fact-->
+<div class="col-sm-3 fact">
+<div class="row">
+<h3><span class="counter">1000</span>+</h3>
+<h5>Satisfied Clients</h5>
+</div>
+</div>
+<!--Fact-->
+</div>
+</div>
+</div>
+<section class="testimonial-sestion">
+<div class="container">
+<h5 class="tittle-head">Client Feedback</h5>
+<div class="fadeOut owl-carousel owl-theme owl-testimonial">
+<div class="item testimonial-item">
+<img src="http://webmingo.com/front/img/svgs/farmer.svg" alt=""/>
+<h5>Aman Kaushik <span>textlab.in</span></h5>
+<p>Great impressions for our website, they work hard and we achieved our goal, thank you entire team for making our project as web presence.</p>
+</div>
+<div class="item testimonial-item">
+<img src="http://webmingo.com/front/img/svgs/welder.svg" alt=""/>
+<h5>Indo German Tours <span>indogermantours.com/</span></h5>
+<p>Digital marketers at Web Mingo implement for clients holistically devised ad meticulously planned, prospect targeted and ROI centric email marketing campaigns. </p>
+</div>
+<div class="item testimonial-item">
+<img src="http://webmingo.com/front/img/svgs/showman.svg" alt=""/>
+<h5>Nafees Nursery <span>nafeesnursery.com</span></h5>
+<p>Excellent job done by entire team of Web Mingo, really satisifed with the amazing design & development from Web Mingo.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="contact-info-section">
+<div class="container">
+<h2>Any Queries? Don’t Hesitate, Feel Free to Call us</h2>
+<div class="info-blocks">
+<div class="row clearfix">
+<!--Info Block-->
+<div class="info-block col-md-6 col-sm-6 col-xs-12">
+<div class="inner">
+<div class="icon-box">
+<span class="icon far fa-envelope-open"></span>
+</div>
+<div class="text">business@webmingo.com</div>
+</div>
+</div>
+<!--Info Block-->
+<div class="info-block col-md-6 col-sm-6 col-xs-12">
+<div class="inner">
+<div class="icon-box">
+<span class="icon fas fa-phone"></span>
+</div>
+<div class="text">+91-7607770184</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="main-footer">
+<div class="bg-icon-1 wow zoomInStable" data-wow-delay="0ms" data-wow-duration="1500ms"></div>
+<!--footer upper-->
+<div class="footer-upper">
+<div class="container">
+<div class="row clearfix">
+<!--Big Column-->
+<div class="big-column col-md-6 col-sm-12 col-xs-12">
+<div class="row clearfix">
+<!--Footer Column-->
+<div class="footer-column col-md-7 col-sm-6 col-xs-12">
+<div class="footer-widget logo-widget">
+<div class="logo">
+<a href="index.php"><img src="http://webmingo.com/front/img/header/logo-b.png" class="img-responsive" alt=""/></a>
+</div>
+<div class="text">Web Mingo IT Solutions Pvt. Ltd. is one of India's leading diversified Information Technology.</div>
+                                    <ul class="social-icon-one">
+                                        <li><a href="https://www.facebook.com/webmingoweb" target="_blank"><span class="fab fa-facebook"></span></a></li>
+                                        <li><a href="https://twitter.com/webmingoweb" target="_blank"><span class="fab fa-twitter"></span></a></li>
+                                        <li><a href="https://www.linkedin.com/company/webmingoweb/" target="_blank"><span class="fab fa-linkedin"></span></a></li>
+                                        <li><a href="https://www.instagram.com/webmingoweb/" target="_blank"><span class="fab fa-instagram"></span></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!--Footer Column-->
+                            <div class="footer-column col-md-5 col-sm-6 col-xs-6">
+                                <div class="footer-widget links-widget">
+									<h2>Our Services</h2>
+                                    <div class="widget-content">
+                                        <ul class="list">
+											<li><a href="http://webmingo.com/front/web_designing">Web Designing</a></li>
+                                            <li><a href="http://webmingo.com/front/ecommerce_development">Ecommerce &amp; CMS</a></li>
+                                            <li><a href="http://webmingo.com/front/design_and_branding">Design &amp; Branding Marketing</a></li>
+                                            <li><a href="http://webmingo.com/front/digital_marketing">Digital Marketing</a></li>
+                                            <li><a href="http://webmingo.com/front/erp_and_crm_softwares">ERP &amp; CRM Softwares</a></li>
+                                            <li><a href="http://webmingo.com/front/mobile_app_development">Mobile App Development</a></li>
+                                            <li><a href="http://webmingo.com/front/shopify_and_wordpress_development">Shopify &amp; Wordpress Development</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!--Big Column-->
+                    <div class="big-column col-md-6 col-sm-12 col-xs-12">
+                        <div class="row clearfix">
+                        
+                            <!--Footer Column-->
+                            <div class="footer-column col-md-6 col-sm-6 col-xs-6">
+                            	<div class="footer-widget links-widget">
+									<h2>Quick Link</h2>
+                                    <div class="widget-content">
+                                        <ul class="list">
+											<li><a href="http://webmingo.com/front/about_us">About us</a></li>
+                                            <li><a href="http://webmingo.com/front/our_expert">Our Expert</a></li>
+                                             <li><a href="http://webmingo.com/front/life_at_webmingo">Life @ Webmingo</a></li>
+                                            <li><a href="http://webmingo.com/front/our-works">Our Works</a></li>
+                                            <li><a href="http://webmingo.com/front/enquiry">Enquiry</a></li>
+                                            <li><a href="http://webmingo.com/front/get_quote">Get a Quote</a></li>
+                                            <li><a href="http://webmingo.com/front/contact">Contact Us</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--Footer Column-->
+                            <div class="footer-column col-md-6 col-sm-6 col-xs-12">
+                                <div class="footer-widget newsletter-widget">
+									<h2>Contact Us</h2>
+                                    <div class="widget-content">
+                                        <ul class="list pad15">
+                                        	<li><i class="fas fa-map-marker"></i> Indira Nagar, Lucknow, U.P., India</li>
+                                       		<li><i class="far fa-envelope-open"></i> business@webmingo.com</li>
+                                       		<li><i class="fas fa-phone"></i> +91-7607770184</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid">
+            	<div class="row">
+            		<div class="seo-main col-sm-12">
+                    	<ul class="list-seo">
+                    		<li><a href="javascript:void(0)">Website Designing Company</a></li>
+                    		<li><a href="javascript:void(0)">Website Development Company</a></li>
+                    		<li><a href="javascript:void(0)">ERP Software Company</a></li>
+                    		<li><a href="javascript:void(0)">E-Commerce Development & Designing</a></li>
+                    		<li><a href="javascript:void(0)">Best Web Development Company</a></li>
+                    		<li><a href="javascript:void(0)">HTML Website Designing</a></li>
+                    		<li><a href="javascript:void(0)">PHP Website Designing</a></li>
+                    		<li><a href="javascript:void(0)">Responsive Website Designing</a></li>
+                    		<li><a href="javascript:void(0)">Low Cost Web Designing Company</a></li>
+                    		<li><a href="javascript:void(0)">Best Website Company</a></li>
+                    		<li><a href="javascript:void(0)">Multivendor E-Commerce Developers</a></li>
+                    		<li><a href="javascript:void(0)">CRM Company</a></li>
+                    		<li><a href="javascript:void(0)">Best CRM Company</a></li>
+                    		<li><a href="javascript:void(0)">Gym Softwares</a></li>
+                    		<li><a href="javascript:void(0)">GYM ERP Software Company</a></li>
+                    		<li><a href="javascript:void(0)">Graphic Designing Company</a></li>
+                    		<li><a href="javascript:void(0)">Digital Marketing Agency</a></li>
+                    		<li><a href="javascript:void(0)">Facebook Promotion Company</a></li>
+                    		<li><a href="javascript:void(0)">SEO Company</a></li>
+                    		<li><a href="javascript:void(0)">Best SEO Company</a></li>
+                    	</ul>
+                    </div>
+            	</div>
+            </div>
+        </div>
+        <!--Footer Bottom-->
+        <div class="footer-bottom">
+        	<div class="container">
+            	<div class="copyright">&copy; Copyright 2018 WebMingo I.T. Solutions. All Rights Reserved | Made with <i class="fas fa-heart"></i></div>
+            </div>
+        </div>
+    </footer>
+<script src="http://webmingo.com/front/js/jquery.min.js"></script> 
+<script src="http://webmingo.com/front/js/popper.min.js"></script> 
+<script src="http://webmingo.com/front/js/bootstrap.min.js"></script> 
+<script src="http://webmingo.com/front/js/smoothscroll.js"></script> 
+<script>
+$(document).ready(function(){
+    $('[data-toggle="tooltip"]').tooltip();   
+});
+</script>
+ <script src="http://webmingo.com/front/owlcarousel/owl.carousel.min.js"></script>  
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.js"></script>
+<script src="http://webmingo.com/front/js/jquery.bootstrap.wizard.js"></script> 
+<script src="http://webmingo.com/front/js/jquery.counterup.min.js"></script> 
+<script src="http://webmingo.com/front/js/waypoints.min.js"></script> 
+<script src="http://webmingo.com/front/js/bootstrap.offcanvas.min.js"></script> 
+<script src="http://webmingo.com/front/js/pagescript.js"></script> 
+<script src="http://webmingo.com/front/js/wow.min.js"></script> 
+<script src="http://webmingo.com/front/js/vidbg.min.js"></script> 
+<script src="http://webmingo.com/front/js/bx.js"></script> 
+<script type="text/javascript" src="http://webmingo.com/front/js/customs.js"></script>
+</body>
+</html>

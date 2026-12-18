@@ -1,0 +1,17 @@
+# Disable directory browsing
+Options -Indexes
+
+# Protect config file
+<Files "config.php">
+    Require all denied
+</Files>
+
+# Protect database file
+<Files "db.php">
+    Require all denied
+</Files>
+
+# (Optional) Protect any .env file
+<Files ".env">
+    Require all denied
+</Files>

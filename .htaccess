@@ -1,0 +1,139 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  
+  RewriteRule ^web_designing$/?$ /web-designing/? [L,NC,R=301]
+  RewriteRule ^ecommerce_development/?$ /ecommerce-development/? [L,NC,R=301]
+  RewriteRule ^get_quote/?$ /get-quote/? [L,NC,R=301]
+  RewriteRule ^digital_marketing/?$ /digital-marketing-services-in-India/? [L,NC,R=301]
+  RewriteRule ^digital-marketing/?$ /digital-marketing-services-in-India/? [L,NC,R=301]
+  RewriteRule ^ppc-marketing-advertising-company/?$ /ppc-marketing-advertising-services-in-india/? [L,NC,R=301]
+  RewriteRule ^ppc_marketing_advertising_company/?$ /ppc-marketing-advertising-services-in-india/? [L,NC,R=301]
+  
+  RewriteRule ^best_seo_service_company/?$ /seo-services-in-india/? [L,NC,R=301]
+  RewriteRule ^best-seo-service-company/?$ /seo-services-in-india/? [L,NC,R=301]
+  
+  RewriteRule ^social_media_marketing_services/?$ /social-media-marketing-services-in-india/? [L,NC,R=301]
+  RewriteRule ^social-media-marketing-services/?$ /social-media-marketing-services-in-india/? [L,NC,R=301]
+  
+  RewriteRule ^mobile_app_development/?$ /mobile-app-development-services-in-India/? [L,NC,R=301]
+  RewriteRule ^mobile-app-development/?$ /mobile-app-development-services-in-India/? [L,NC,R=301]
+  
+  
+  RewriteRule ^design_and_branding/?$ /design-and-branding/? [L,NC,R=301]
+  RewriteRule ^life_at_webmingo/?$ /life-at-webmingo/? [L,NC,R=301]
+  RewriteRule ^shopify_and_wordpress_development/?$ /shopify-and-wordpress-development/? [L,NC,R=301]
+  RewriteRule ^privacy_policy/?$ /privacy-policy/? [L,NC,R=301]
+  RewriteRule ^terms_and_conditions/?$ /terms-and-conditions/? [L,NC,R=301]
+  RewriteRule ^mobile_app_development/?$ /mobile-app-development/? [L,NC,R=301]
+  RewriteRule ^erp_and_crm_softwares/?$ /erp-and-crm-softwares/? [L,NC,R=301]
+  RewriteRule ^refund_policy/?$ /refund-policy/? [L,NC,R=301]
+  RewriteRule ^opening_for_meanstack_developer/?$ /opening-for-meanstack-developer/? [L,NC,R=301]
+  RewriteRule ^our_works/?$ /our-works/? [L,NC,R=301]
+  RewriteRule ^about_us/?$ /about-us/? [L,NC,R=301]
+  RewriteCond %{HTTP_HOST} ^webmingo.com [NC]
+RewriteRule ^(.*)$ http://www.webmingo.com/$1 [L,R=301,NC]
+  
+  RewriteBase /
+  RewriteRule ^index\.html?$ / [NC,R,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  
+  RewriteRule ^(.*)$ index.php?/$1 [L,QSA] 
+  
+ 
+ 
+ 
+
+</IfModule>
+# Apache config
+<FilesMatch ".(eot|ttf|otf|woff)">
+    Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # Images
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+
+  # Video
+  ExpiresByType video/webm "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 1 year"
+  ExpiresByType video/mpeg "access plus 1 year"
+
+  # Fonts
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresByType font/otf "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/font-woff "access plus 1 year"
+
+  # CSS, JavaScript
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+
+  # Others
+  ExpiresByType application/pdf "access plus 1 month"
+  ExpiresByType image/vnd.microsoft.icon "access plus 1 year"
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html
+AddOutputFilterByType DEFLATE text/css
+AddOutputFilterByType DEFLATE text/javascript
+AddOutputFilterByType DEFLATE text/xml
+AddOutputFilterByType DEFLATE text/plain
+AddOutputFilterByType DEFLATE image/x-icon
+AddOutputFilterByType DEFLATE image/svg+xml
+AddOutputFilterByType DEFLATE application/rss+xml
+AddOutputFilterByType DEFLATE application/javascript
+AddOutputFilterByType DEFLATE application/x-javascript
+AddOutputFilterByType DEFLATE application/xml
+AddOutputFilterByType DEFLATE application/xhtml+xml
+AddOutputFilterByType DEFLATE application/x-font
+AddOutputFilterByType DEFLATE application/x-font-truetype
+AddOutputFilterByType DEFLATE application/x-font-ttf
+AddOutputFilterByType DEFLATE application/x-font-otf
+AddOutputFilterByType DEFLATE application/x-font-opentype
+AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+AddOutputFilterByType DEFLATE font/ttf
+AddOutputFilterByType DEFLATE font/otf
+AddOutputFilterByType DEFLATE font/opentype
+# For Olders Browsers Which Can't Handle Compression
+BrowserMatch ^Mozilla/4 gzip-only-text/html
+BrowserMatch ^Mozilla/4\.0[678] no-gzip
+BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+</IfModule>
+<ifModule mod_gzip.c>
+mod_gzip_on Yes
+mod_gzip_dechunk Yes
+mod_gzip_item_include file \.(html?|txt|css|js|php|pl)$
+mod_gzip_item_include mime ^application/x-javascript.*
+mod_gzip_item_include mime ^text/.*
+mod_gzip_item_exclude rspheader ^Content-Encoding:.*gzip.*
+mod_gzip_item_exclude mime ^image/.*
+mod_gzip_item_include handler ^cgi-script$
+</ifModule>
+
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php7_module>
+
+</IfModule>
+<IfModule lsapi_module>
+
+</IfModule>
+# END cPanel-generated php ini directives, do not edit
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php83” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php83 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

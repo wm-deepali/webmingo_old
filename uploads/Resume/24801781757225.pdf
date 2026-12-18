@@ -1,0 +1,865 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 10 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 8704
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.058824 .164706 .266667 rg
+n 0 734.1732 595.2756 107.7165 re f*
+.117647 .376471 .568627 rg
+n 0 732.1732 595.2756 2 re f*
+1 1 1 rg
+BT /F2 24 Tf 28.8 TL ET
+BT 1 0 0 1 51.02362 793.7008 Tm (SHUBHAM TYAGI) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.788235 .839216 .894118 rg
+BT 1 0 0 1 51.02362 773.8583 Tm (Senior Android Developer  |  Kotlin  |  Jetpack Compose  |  POS & Payments) Tj T* ET
+BT /F1 8.8 Tf 10.56 TL ET
+1 1 1 rg
+BT 1 0 0 1 51.02362 751.1811 Tm (Hapur, Uttar Pradesh, India     +91-9557582700     shubhamtyagi5930@gmail.com     linkedin.com/in/shubham-tyagi-3b573415b) Tj T* ET
+BT /F1 8 Tf 9.6 TL ET
+.352941 .407843 .470588 rg
+BT 1 0 0 1 420.0839 28.34646 Tm (Shubham Tyagi  |  Portfolio  |  Page 1) Tj T* ET
+Q
+q
+1 0 0 1 56.69291 691.1654 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.117647 .376471 .568627 RG
+.8 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 689.1654 cm
+Q
+q
+1 0 0 1 57.02362 605.1654 cm
+q
+BT 1 0 0 1 0 74 Tm 4.716213 Tw 14 TL /F1 10 Tf .121569 .160784 .2 rg (Senior Android Developer with 4+ years of experience building scalable, production-grade mobile) Tj T* 0 Tw -0.00611 Tw (applications in Kotlin and Java. Specialized in ) Tj /F2 10 Tf (POS and payment systems) Tj /F1 10 Tf (, with shipped applications live on) Tj T* 0 Tw .586556 Tw (the Clover Store, PAX Store, and Google Play. Deep working knowledge of MVVM and Clean Architecture,) Tj T* 0 Tw -0.091666 Tw (Jetpack Compose, Dagger Hilt, Coroutines, and secure transaction handling \(PCI, SSL pinning, NFC, P2PE\).) Tj T* 0 Tw 2.521668 Tw (Comfortable translating Figma designs into pixel-perfect UIs, integrating hardware SDKs \(Clover, PAX,) Tj T* 0 Tw (BroadPOS\), and mentoring junior engineers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 581.1654 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (CORE STRENGTHS) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.117647 .376471 .568627 RG
+.8 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 56.69291 500.1654 cm
+q
+.901961 .92549 .94902 rg
+n 0 81 481.8898 -81 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 60 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Shipped at Scale) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.7402 60 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F2 9.5 Tf .121569 .160784 .2 rg (POS & Payments Specialist) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.4803 60 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Architecture-First) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 20 cm
+q
+.352941 .407843 .470588 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (Apps live on Clover Store, PAX) Tj T* (Store, and Google Play.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.7402 8 cm
+q
+.352941 .407843 .470588 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (Clover SDK, PAX SDK, Elavon) Tj T* (P2PE BroadPOS, NFC,) Tj T* (WebSocket.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.4803 20 cm
+q
+.352941 .407843 .470588 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (MVVM / Clean Architecture with) Tj T* (modular Gradle builds.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .831373 .866667 RG
+.4 w
+n 0 81 m 481.8898 81 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 81 l S
+n 481.8898 0 m 481.8898 81 l S
+n 0 52 m 481.8898 52 l S
+n 158.7402 0 m 158.7402 81 l S
+n 317.4803 0 m 317.4803 81 l S
+Q
+Q
+Q
+q
+1 0 0 1 56.69291 480.1654 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (WORK EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.117647 .376471 .568627 RG
+.8 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 478.1654 cm
+Q
+q
+1 0 0 1 56.69291 449.1654 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 15 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Senior Software Engineer \227 Android) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 2 cm
+q
+.117647 .376471 .568627 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Chetu) Tj T* ET
+Q
+Q
+q
+1 0 0 1 340.1575 17 cm
+q
+.352941 .407843 .470588 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL 87.69628 0 Td (2022 \227 2026) Tj T* -87.69628 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 422.1654 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 12 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Built scalable Android applications on an MVVM architecture with modular, reusable components to support) Tj T* (long-term maintainability and feature velocity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 393.1654 cm
+q
+BT 1 0 0 1 12 17.5 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Engineered POS and payment systems for ) Tj /F2 9.5 Tf (Clover devices) Tj /F1 9.5 Tf (, enabling peer-to-peer payments and secure) Tj T* (NFC-based transactions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 364.1654 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 12 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Translated Figma designs into pixel-perfect UIs while strictly adhering to Material Design guidelines for) Tj T* (consistent behavior across device form factors.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 335.1654 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 12 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Collaborated with backend and design teams to streamline API integration and drive measurable performance) Tj T* (improvements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 306.1654 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 12 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Mentored junior developers on Kotlin best practices, dependency injection patterns, and advanced UI) Tj T* (performance debugging.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 284.1654 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (KEY PROJECTS) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.117647 .376471 .568627 RG
+.8 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 282.1654 cm
+Q
+q
+1 0 0 1 56.69291 263.1654 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Retail POS App) Tj T* ET
+Q
+Q
+q
+1 0 0 1 311.811 4 cm
+q
+.117647 .376471 .568627 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL 96.53974 0 Td (Live on PAX Store) Tj T* -96.53974 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 236.1654 cm
+q
+BT 1 0 0 1 12 17.5 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Engineered a comprehensive retail management application integrated with ) Tj /F2 9.5 Tf (Elavon P2PE BroadPOS) Tj /F1 9.5 Tf ( devices) Tj T* (to streamline in-store operations, sales, and reporting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 207.1654 cm
+q
+BT 1 0 0 1 12 17.5 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Architected the solution using MVVM with ) Tj /F2 9.5 Tf (Dagger Hilt) Tj /F1 9.5 Tf ( for dependency injection and Gradle-based) Tj T* (modularization for parallel feature work.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 178.1654 cm
+q
+BT 1 0 0 1 12 17.5 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Implemented secure local storage with ) Tj /F2 9.5 Tf (Room Database) Tj /F1 9.5 Tf ( and remote sync with ) Tj /F2 9.5 Tf (Retrofit) Tj /F1 9.5 Tf (, delivering reliable) Tj T* (offline capability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 162.6654 cm
+q
+BT 1 0 0 1 12 4 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Secured transactions by adhering to ) Tj /F2 9.5 Tf (PCI standards) Tj /F1 9.5 Tf ( and implementing ) Tj /F2 9.5 Tf (SSL certificate pinning) Tj /F1 9.5 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 156.6654 cm
+Q
+q
+1 0 0 1 56.69291 137.6654 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Clover POS App) Tj T* ET
+Q
+Q
+q
+1 0 0 1 311.811 4 cm
+q
+.117647 .376471 .568627 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL 88.54774 0 Td (Live on Clover Store) Tj T* -88.54774 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 110.6654 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 12 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Developed a point-of-sale application for Clover devices managing product inventory, sales tracking, and) Tj T* (automated reporting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 81.66535 cm
+q
+BT 1 0 0 1 12 17.5 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Enabled seamless device communication \("handshakes"\) between POS hardware and Windows applications) Tj T* (via ) Tj /F2 9.5 Tf (WebSocket) Tj /F1 9.5 Tf ( and REST APIs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 52.66535 cm
+q
+BT 1 0 0 1 12 17.5 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Built on MVVM with ) Tj /F2 9.5 Tf (LiveData) Tj /F1 9.5 Tf ( and Gradle-based modularization to support scalable feature delivery across) Tj T* (teams.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+212 676.0998 20 12 re
+f*
+0 0 0 rg
+BT
+/F1-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 213.72 678.0998 Tm
+(3\05610) Tj
+T*
+ET
+1 1 1 rg
+n
+300 466.3028 245 12 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 398.439 468.8028 Tm
+(February 2022  \227  December 2025) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 12 0 R
+/F2 8 0 R
+/F2-0 13 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 5370
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.117647 .376471 .568627 rg
+n 0 838.8898 595.2756 3 re f*
+BT /F1 8 Tf 9.6 TL ET
+.352941 .407843 .470588 rg
+BT 1 0 0 1 420.0839 28.34646 Tm (Shubham Tyagi  |  Portfolio  |  Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 775.1969 cm
+Q
+q
+1 0 0 1 56.69291 756.1969 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Service Provider App) Tj T* ET
+Q
+Q
+q
+1 0 0 1 311.811 4 cm
+q
+.117647 .376471 .568627 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL 89.53774 0 Td (Live on Google Play) Tj T* -89.53774 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 729.1969 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 12 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Spearheaded critical modules including session management \(login/logout\), timeout handling, and dynamic) Tj T* (mapping functionality.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 700.1969 cm
+q
+BT 1 0 0 1 12 17.5 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Resolved complex UI-state issues and critical bugs by applying ) Tj /F2 9.5 Tf (Clean Architecture) Tj /F1 9.5 Tf ( principles, producing a) Tj T* (stable and responsive experience.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 684.6969 cm
+q
+BT 1 0 0 1 12 4 Tm 13.5 TL /F1 9.5 Tf .121569 .160784 .2 rg (\177 Built the UI layer with ) Tj /F2 9.5 Tf (Jetpack Compose) Tj /F1 9.5 Tf ( and Kotlin ) Tj /F2 9.5 Tf (Flows) Tj /F1 9.5 Tf (, on a Gradle-modularized codebase.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 662.6969 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.117647 .376471 .568627 RG
+.8 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 660.6969 cm
+Q
+q
+1 0 0 1 56.69291 637.6969 cm
+q
+.901961 .92549 .94902 rg
+n 0 23 127.5591 -23 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 5 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Languages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 5 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Kotlin, Java, XML) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .831373 .866667 RG
+.3 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 56.69291 601.6969 cm
+q
+.901961 .92549 .94902 rg
+n 0 36 127.5591 -36 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 18 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Android Frameworks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 5 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (Jetpack Compose, MVVM / Clean Architecture, Coroutines, Dagger Hilt, Retrofit,) Tj T* (Room Database, Firebase) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .831373 .866667 RG
+.3 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 56.69291 565.6969 cm
+q
+.901961 .92549 .94902 rg
+n 0 36 127.5591 -36 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 18 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F2 9.5 Tf .058824 .164706 .266667 rg (POS & Hardware) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 5 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf .121569 .160784 .2 rg (Clover SDK, PAX SDK \(Semi & Full Integration\), Elavon P2PE BroadPOS,) Tj T* (WebSocket, NFC) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .831373 .866667 RG
+.3 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 56.69291 542.6969 cm
+q
+.901961 .92549 .94902 rg
+n 0 23 127.5591 -23 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 5 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Tools) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 5 cm
+q
+.121569 .160784 .2 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Git, Android Studio, Postman, Figma, Jira, Gradle) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .831373 .866667 RG
+.3 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 56.69291 506.6969 cm
+q
+.901961 .92549 .94902 rg
+n 0 36 127.5591 -36 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 18 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Core Concepts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131.5591 5 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf .121569 .160784 .2 rg (CI/CD Pipelines, Multi-module Apps, Memory Management, Concurrency &) Tj T* (Multi-threading, Dependency Management) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .831373 .866667 RG
+.3 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 56.69291 486.6969 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.117647 .376471 .568627 RG
+.8 w
+n 0 0 m 481.8898 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 484.6969 cm
+Q
+q
+1 0 0 1 56.69291 451.6969 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (B.Tech in Mechanical Engineering) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 3 cm
+q
+.117647 .376471 .568627 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Dr. A.P.J. Abdul Kalam Technical University \(AKTU\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 340.1575 18 cm
+q
+.352941 .407843 .470588 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL 87.69628 0 Td (2013 \227 2017) Tj T* -87.69628 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+58 534.7308 125 24 re
+f*
+n
+183 534.7308 362 24 re
+f*
+0.058824 0.164706 0.266667 rg
+BT
+/F2-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 60.69 549.7308 Tm
+(Tools \046 AI Agents) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 188.25 549.7308 Tm
+(Git\054 Android Studio\054 Postman\054 Figma\054 Jira\054 Gradle\054) Tj
+T*
+ET
+BT
+1 0 0 1 188.25 536.7308 Tm
+(GitHub Copilot\054 Google Gemini API\054 Firebase Genkit) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000120 00000 n 
+0000000169 00000 n 
+0000000422 00000 n 
+0000009178 00000 n 
+0000009285 00000 n 
+0000009392 00000 n 
+0000009504 00000 n 
+0000009619 00000 n 
+0000009888 00000 n 
+0000015311 00000 n 
+0000015419 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+15532
+%%EOF

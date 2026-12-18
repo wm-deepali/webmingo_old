@@ -1,0 +1,2 @@
+[22-Mar-2023 06:56:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/webmingo/public_html/seo-google-ads-ppc/index.php:1) in /home/webmingo/public_html/seo-google-ads-ppc/index.php on line 675
+[22-Mar-2023 06:56:44 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/webmingo/public_html/seo-google-ads-ppc/index.php:1) in /home/webmingo/public_html/seo-google-ads-ppc/index.php on line 675

@@ -1,0 +1,12 @@
+<meta name="Lang" content="en-IN"/>
+<meta name="Publisher" content="Web Mingo"/> 
+<meta name="distribution" content="Local">
+<meta name="revisit-after" content="2 days">
+<meta name="robots" content="index,follow">
+<meta name="YahooSeeker" content="index,follow">
+<meta name="Author" content="Web Mingo"/> 
+<meta name="msnbot" content="index,follow">
+<meta name="googlebot" content="index,follow">
+<meta name="Rating" content="General">
+<meta name="allow-search" content="yes">
+<meta name="expires" content="never">
